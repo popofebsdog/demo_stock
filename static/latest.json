@@ -1,21 +1,305 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-17",
   "top": 50,
-  "count": 278,
+  "count": 279,
   "records": [
     {
-      "symbol": "1815",
-      "name": "富喬",
+      "symbol": "2609",
+      "name": "陽明",
+      "market": "TWSE",
+      "score": 6,
+      "close": 58.7,
+      "change_pct": 5.385996409335727,
+      "volume": 17178693,
+      "reasons": [
+        "站上MA20(56.50)",
+        "MACD動能轉強",
+        "RSI健康(61.1)",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "2027",
+      "name": "大成鋼",
+      "market": "TWSE",
+      "score": 6,
+      "close": 47.3,
+      "change_pct": 7.0135746606334886,
+      "volume": 16525555,
+      "reasons": [
+        "站上MA20(45.29)",
+        "MACD動能轉強",
+        "RSI健康(64.0)",
+        "上漲放量",
+        "多方K線:大紅K、晨星"
+      ],
+      "patterns": [
+        "大紅K",
+        "晨星"
+      ]
+    },
+    {
+      "symbol": "5340",
+      "name": "建榮",
       "market": "TPEx",
       "score": 6,
-      "close": 132.5,
-      "change_pct": 9.95850622406639,
-      "volume": 95351871,
+      "close": 70.6,
+      "change_pct": 9.968847352024932,
+      "volume": 4381908,
       "reasons": [
-        "站上MA20(119.62)",
+        "站上MA20(70.28)",
         "MACD動能轉強",
-        "RSI健康(46.1)",
+        "RSI健康(53.7)",
         "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "4540",
+      "name": "全球傳動",
+      "market": "TWSE",
+      "score": 6,
+      "close": 57.4,
+      "change_pct": 9.961685823754795,
+      "volume": 3924892,
+      "reasons": [
+        "站上MA20(49.67)",
+        "MACD動能轉強",
+        "RSI健康(69.0)",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "1519",
+      "name": "華城",
+      "market": "TWSE",
+      "score": 6,
+      "close": 584.0,
+      "change_pct": 9.981167608286253,
+      "volume": 2857674,
+      "reasons": [
+        "站上MA20(500.27)",
+        "MACD動能轉強",
+        "RSI健康(65.3)",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "2365",
+      "name": "昆盈",
+      "market": "TWSE",
+      "score": 6,
+      "close": 23.1,
+      "change_pct": 10.000000000000005,
+      "volume": 2571604,
+      "reasons": [
+        "站上MA20(20.96)",
+        "MACD動能轉強",
+        "RSI健康(62.5)",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "6215",
+      "name": "和椿",
+      "market": "TWSE",
+      "score": 6,
+      "close": 82.2,
+      "change_pct": 9.893048128342254,
+      "volume": 2441668,
+      "reasons": [
+        "站上MA20(69.81)",
+        "MACD動能轉強",
+        "RSI健康(67.1)",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "1536",
+      "name": "和大",
+      "market": "TWSE",
+      "score": 6,
+      "close": 37.75,
+      "change_pct": 9.898107714701597,
+      "volume": 1674605,
+      "reasons": [
+        "站上MA20(33.55)",
+        "MACD動能轉強",
+        "RSI健康(64.9)",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "4909",
+      "name": "新復興",
+      "market": "TPEx",
+      "score": 6,
+      "close": 33.9,
+      "change_pct": 9.88654781199352,
+      "volume": 1072831,
+      "reasons": [
+        "站上MA20(31.11)",
+        "MACD動能轉強",
+        "RSI健康(59.8)",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "6741",
+      "name": "91APP*-KY",
+      "market": "TPEx",
+      "score": 6,
+      "close": 43.05,
+      "change_pct": 9.961685823754786,
+      "volume": 1072565,
+      "reasons": [
+        "站上MA20(39.65)",
+        "MACD動能轉強",
+        "RSI健康(61.0)",
+        "上漲放量",
+        "多方K線:大紅K、晨星"
+      ],
+      "patterns": [
+        "大紅K",
+        "晨星"
+      ]
+    },
+    {
+      "symbol": "8043",
+      "name": "蜜望實",
+      "market": "TPEx",
+      "score": 6,
+      "close": 74.2,
+      "change_pct": 9.92592592592593,
+      "volume": 896361,
+      "reasons": [
+        "站上MA20(73.62)",
+        "MACD動能轉強",
+        "RSI健康(53.1)",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "3563",
+      "name": "牧德",
+      "market": "TWSE",
+      "score": 6,
+      "close": 577.0,
+      "change_pct": 9.904761904761905,
+      "volume": 871525,
+      "reasons": [
+        "站上MA20(527.60)",
+        "MACD動能轉強",
+        "RSI健康(58.4)",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "3322",
+      "name": "建舜電",
+      "market": "TPEx",
+      "score": 6,
+      "close": 7.3,
+      "change_pct": 9.939759036144581,
+      "volume": 339332,
+      "reasons": [
+        "站上MA20(6.98)",
+        "MACD動能轉強",
+        "RSI健康(56.9)",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "2408",
+      "name": "南亞科",
+      "market": "TWSE",
+      "score": 5,
+      "close": 317.5,
+      "change_pct": 5.833333333333333,
+      "volume": 53617991,
+      "reasons": [
+        "站上MA20(316.35)",
+        "MACD動能轉強",
+        "RSI健康(52.0)",
+        "多方K線:錘子線"
+      ],
+      "patterns": [
+        "錘子線"
+      ]
+    },
+    {
+      "symbol": "2618",
+      "name": "長榮航",
+      "market": "TWSE",
+      "score": 5,
+      "close": 45.6,
+      "change_pct": 2.818489289740699,
+      "volume": 43990184,
+      "reasons": [
+        "站上MA20(45.40)",
+        "MACD動能轉強",
+        "RSI健康(50.4)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "2374",
+      "name": "佳能",
+      "market": "TWSE",
+      "score": 5,
+      "close": 58.6,
+      "change_pct": 8.921933085501852,
+      "volume": 22945609,
+      "reasons": [
+        "站上MA20(48.05)",
+        "MACD動能轉強",
+        "RSI健康(68.7)",
         "多方K線:大紅K"
       ],
       "patterns": [
@@ -26,15 +310,14 @@
       "symbol": "3105",
       "name": "穩懋",
       "market": "TPEx",
-      "score": 6,
-      "close": 612.0,
-      "change_pct": 8.51063829787234,
-      "volume": 54484030,
+      "score": 5,
+      "close": 585.0,
+      "change_pct": 9.962406015037594,
+      "volume": 22367786,
       "reasons": [
-        "站上MA20(478.12)",
+        "站上MA20(509.02)",
         "MACD動能轉強",
-        "RSI健康(54.3)",
-        "上漲放量",
+        "RSI健康(64.8)",
         "多方K線:大紅K"
       ],
       "patterns": [
@@ -42,587 +325,17 @@
       ]
     },
     {
-      "symbol": "2353",
-      "name": "宏碁",
-      "market": "TWSE",
-      "score": 6,
-      "close": 29.05,
-      "change_pct": 4.6846846846846875,
-      "volume": 17227125,
-      "reasons": [
-        "站上MA20(28.66)",
-        "MACD動能轉強",
-        "RSI健康(46.8)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "8996",
-      "name": "高力",
-      "market": "TWSE",
-      "score": 6,
-      "close": 1340.0,
-      "change_pct": 9.836065573770492,
-      "volume": 8498324,
-      "reasons": [
-        "站上MA20(1148.55)",
-        "MACD動能轉強",
-        "RSI健康(46.1)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "6108",
-      "name": "競國",
-      "market": "TWSE",
-      "score": 6,
-      "close": 38.85,
-      "change_pct": 9.900990099009901,
-      "volume": 8128327,
-      "reasons": [
-        "站上MA20(35.47)",
-        "MACD動能轉強",
-        "RSI健康(46.8)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "8021",
-      "name": "尖點",
-      "market": "TWSE",
-      "score": 6,
-      "close": 324.5,
-      "change_pct": 10.0,
-      "volume": 6401519,
-      "reasons": [
-        "站上MA20(308.23)",
-        "MACD動能轉強",
-        "RSI健康(40.2)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "1569",
-      "name": "濱川",
-      "market": "TPEx",
-      "score": 6,
-      "close": 89.9,
-      "change_pct": 9.902200488997547,
-      "volume": 6168448,
-      "reasons": [
-        "站上MA20(82.84)",
-        "MACD動能轉強",
-        "RSI健康(44.2)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "3081",
-      "name": "聯亞",
-      "market": "TPEx",
-      "score": 6,
-      "close": 1830.0,
-      "change_pct": 9.90990990990991,
-      "volume": 4477614,
-      "reasons": [
-        "站上MA20(1718.25)",
-        "MACD動能轉強",
-        "RSI健康(42.0)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "2328",
-      "name": "廣宇",
-      "market": "TWSE",
-      "score": 6,
-      "close": 43.65,
-      "change_pct": 9.94962216624686,
-      "volume": 4304599,
-      "reasons": [
-        "站上MA20(40.98)",
-        "MACD動能轉強",
-        "RSI健康(44.7)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "4931",
-      "name": "新盛力",
-      "market": "TPEx",
-      "score": 6,
-      "close": 163.5,
-      "change_pct": 9.731543624161073,
-      "volume": 3396830,
-      "reasons": [
-        "站上MA20(154.82)",
-        "MACD動能轉強",
-        "RSI健康(44.4)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "6412",
-      "name": "群電",
-      "market": "TWSE",
-      "score": 6,
-      "close": 55.6,
-      "change_pct": 9.881422924901186,
-      "volume": 2588278,
-      "reasons": [
-        "站上MA20(52.30)",
-        "MACD動能轉強",
-        "RSI健康(53.8)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "3022",
-      "name": "威強電",
-      "market": "TWSE",
-      "score": 6,
-      "close": 74.9,
-      "change_pct": 9.985315712187953,
-      "volume": 2262292,
-      "reasons": [
-        "站上MA20(69.97)",
-        "MACD動能轉強",
-        "RSI健康(52.5)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "8289",
-      "name": "泰藝",
-      "market": "TPEx",
-      "score": 6,
-      "close": 46.2,
-      "change_pct": 10.000000000000005,
-      "volume": 2082616,
-      "reasons": [
-        "站上MA20(37.80)",
-        "MACD動能轉強",
-        "RSI健康(57.4)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "6245",
-      "name": "立端",
-      "market": "TPEx",
-      "score": 6,
-      "close": 88.6,
-      "change_pct": 9.925558312655088,
-      "volume": 1553056,
-      "reasons": [
-        "站上MA20(81.06)",
-        "MACD動能轉強",
-        "RSI健康(46.2)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "3455",
-      "name": "由田",
-      "market": "TPEx",
-      "score": 6,
-      "close": 160.5,
-      "change_pct": 9.931506849315069,
-      "volume": 1468770,
-      "reasons": [
-        "站上MA20(153.57)",
-        "MACD動能轉強",
-        "RSI健康(41.2)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "6156",
-      "name": "松上",
-      "market": "TPEx",
-      "score": 6,
-      "close": 23.15,
-      "change_pct": 9.976247030878868,
-      "volume": 1257961,
-      "reasons": [
-        "站上MA20(20.21)",
-        "MACD動能轉強",
-        "RSI健康(55.2)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "6811",
-      "name": "宏碁資訊",
-      "market": "TPEx",
-      "score": 6,
-      "close": 258.5,
-      "change_pct": 10.0,
-      "volume": 558919,
-      "reasons": [
-        "站上MA20(228.62)",
-        "MACD動能轉強",
-        "RSI健康(53.6)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "6225",
-      "name": "天瀚",
-      "market": "TWSE",
-      "score": 6,
-      "close": 98.6,
-      "change_pct": 9.921962095875148,
-      "volume": 374335,
-      "reasons": [
-        "站上MA20(81.88)",
-        "MACD動能轉強",
-        "RSI健康(69.8)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "6114",
-      "name": "久威",
-      "market": "TPEx",
-      "score": 6,
-      "close": 21.7,
-      "change_pct": 9.595959595959588,
-      "volume": 361760,
-      "reasons": [
-        "站上MA20(19.38)",
-        "MACD動能轉強",
-        "RSI健康(53.0)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "2236",
-      "name": "百達-KY",
-      "market": "TWSE",
-      "score": 6,
-      "close": 91.6,
-      "change_pct": 9.963985594237693,
-      "volume": 297428,
-      "reasons": [
-        "站上MA20(86.22)",
-        "MACD動能轉強",
-        "RSI健康(48.9)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "7714",
-      "name": "創泓科技",
-      "market": "TPEx",
-      "score": 6,
-      "close": 157.5,
-      "change_pct": 9.75609756097561,
-      "volume": 261330,
-      "reasons": [
-        "站上MA20(138.28)",
-        "MACD動能轉強",
-        "RSI健康(51.6)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "5450",
-      "name": "南良",
-      "market": "TPEx",
-      "score": 6,
-      "close": 13.0,
-      "change_pct": 9.704641350210974,
-      "volume": 257561,
-      "reasons": [
-        "站上MA20(12.40)",
-        "MACD動能轉強",
-        "RSI健康(48.5)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "3485",
-      "name": "敘豐",
-      "market": "TPEx",
-      "score": 6,
-      "close": 182.5,
-      "change_pct": 9.939759036144578,
-      "volume": 247546,
-      "reasons": [
-        "站上MA20(164.90)",
-        "MACD動能轉強",
-        "RSI健康(45.6)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "3419",
-      "name": "譁裕",
-      "market": "TWSE",
-      "score": 6,
-      "close": 9.71,
-      "change_pct": 9.966024915062297,
-      "volume": 242976,
-      "reasons": [
-        "站上MA20(9.30)",
-        "MACD動能轉強",
-        "RSI健康(48.1)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "7730",
-      "name": "暉盛-創",
-      "market": "TWSE",
-      "score": 6,
-      "close": 168.0,
-      "change_pct": 9.803921568627452,
-      "volume": 228299,
-      "reasons": [
-        "站上MA20(155.07)",
-        "MACD動能轉強",
-        "RSI健康(44.3)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "6752",
-      "name": "叡揚",
-      "market": "TPEx",
-      "score": 6,
-      "close": 96.9,
-      "change_pct": 9.988649262202038,
-      "volume": 209389,
-      "reasons": [
-        "站上MA20(86.79)",
-        "MACD動能轉強",
-        "RSI健康(54.0)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "8024",
-      "name": "佑華",
-      "market": "TPEx",
-      "score": 6,
-      "close": 11.3,
-      "change_pct": 9.70873786407767,
-      "volume": 201068,
-      "reasons": [
-        "站上MA20(9.60)",
-        "MACD動能轉強",
-        "RSI健康(55.3)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "7547",
-      "name": "碩網",
-      "market": "TPEx",
-      "score": 6,
-      "close": 51.5,
-      "change_pct": 9.808102345415781,
-      "volume": 178996,
-      "reasons": [
-        "站上MA20(49.00)",
-        "MACD動能轉強",
-        "RSI健康(47.7)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "5398",
-      "name": "慕康生醫",
-      "market": "TPEx",
-      "score": 6,
-      "close": 16.65,
-      "change_pct": 9.900990099009901,
-      "volume": 112561,
-      "reasons": [
-        "站上MA20(15.88)",
-        "MACD動能轉強",
-        "RSI健康(50.0)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "8924",
-      "name": "大田",
-      "market": "TPEx",
-      "score": 6,
-      "close": 38.9,
-      "change_pct": 9.887005649717514,
-      "volume": 87036,
-      "reasons": [
-        "站上MA20(37.48)",
-        "MACD動能轉強",
-        "RSI健康(46.1)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "6906",
-      "name": "現觀科",
-      "market": "TWSE",
-      "score": 6,
-      "close": 69.0,
-      "change_pct": 9.872611464968157,
-      "volume": 79403,
-      "reasons": [
-        "站上MA20(65.06)",
-        "MACD動能轉強",
-        "RSI健康(49.3)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "7805",
-      "name": "威聯通",
-      "market": "TPEx",
-      "score": 6,
-      "close": 374.0,
-      "change_pct": 10.0,
-      "volume": 66828,
-      "reasons": [
-        "站上MA20(359.73)",
-        "MACD動能轉強",
-        "RSI健康(45.3)",
-        "上漲放量",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "0050",
-      "name": "元大台灣50",
+      "symbol": "2492",
+      "name": "華新科",
       "market": "TWSE",
       "score": 5,
-      "close": 99.2,
-      "change_pct": 1.9527235354573544,
-      "volume": 94145212,
+      "close": 240.5,
+      "change_pct": 9.817351598173515,
+      "volume": 20392373,
       "reasons": [
-        "站上MA20(95.25)",
+        "站上MA20(224.18)",
         "MACD動能轉強",
-        "RSI健康(46.4)",
+        "RSI健康(58.6)",
         "多方K線:大紅K"
       ],
       "patterns": [
@@ -630,17 +343,17 @@
       ]
     },
     {
-      "symbol": "1303",
-      "name": "南亞",
+      "symbol": "3711",
+      "name": "日月光投控",
       "market": "TWSE",
       "score": 5,
-      "close": 274.5,
-      "change_pct": 8.070866141732283,
-      "volume": 91532786,
+      "close": 534.0,
+      "change_pct": 8.536585365853659,
+      "volume": 18452168,
       "reasons": [
-        "站上MA20(258.32)",
+        "站上MA20(524.62)",
         "MACD動能轉強",
-        "RSI健康(43.9)",
+        "RSI健康(53.4)",
         "多方K線:大紅K"
       ],
       "patterns": [
@@ -648,71 +361,17 @@
       ]
     },
     {
-      "symbol": "3481",
-      "name": "群創",
+      "symbol": "2464",
+      "name": "盟立",
       "market": "TWSE",
       "score": 5,
-      "close": 37.0,
-      "change_pct": 3.932584269662917,
-      "volume": 79943908,
+      "close": 180.5,
+      "change_pct": 9.72644376899696,
+      "volume": 14804881,
       "reasons": [
-        "站上MA20(35.44)",
+        "站上MA20(157.45)",
         "MACD動能轉強",
-        "RSI健康(44.4)",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "2303",
-      "name": "聯電",
-      "market": "TWSE",
-      "score": 5,
-      "close": 94.7,
-      "change_pct": 1.937567276641547,
-      "volume": 66930530,
-      "reasons": [
-        "站上MA20(93.40)",
-        "MACD動能轉強",
-        "RSI健康(44.6)",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "6770",
-      "name": "力積電",
-      "market": "TWSE",
-      "score": 5,
-      "close": 54.8,
-      "change_pct": 3.787878787878788,
-      "volume": 51388530,
-      "reasons": [
-        "站上MA20(53.00)",
-        "MACD動能轉強",
-        "RSI健康(47.3)",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "2327",
-      "name": "國巨*",
-      "market": "TWSE",
-      "score": 5,
-      "close": 399.5,
-      "change_pct": 6.8181818181818175,
-      "volume": 41663485,
-      "reasons": [
-        "站上MA20(366.32)",
-        "MACD動能轉強",
-        "RSI健康(48.1)",
+        "RSI健康(67.7)",
         "多方K線:大紅K"
       ],
       "patterns": [
@@ -724,13 +383,13 @@
       "name": "光寶科",
       "market": "TWSE",
       "score": 5,
-      "close": 230.0,
-      "change_pct": 9.785202863961814,
-      "volume": 28348950,
+      "close": 213.5,
+      "change_pct": 9.768637532133676,
+      "volume": 11582846,
       "reasons": [
-        "站上MA20(209.10)",
+        "站上MA20(202.53)",
         "MACD動能轉強",
-        "RSI健康(49.5)",
+        "RSI健康(56.9)",
         "多方K線:大紅K"
       ],
       "patterns": [
@@ -738,17 +397,17 @@
       ]
     },
     {
-      "symbol": "2449",
-      "name": "京元電子",
+      "symbol": "6949",
+      "name": "沛爾*-創",
       "market": "TWSE",
       "score": 5,
-      "close": 209.0,
-      "change_pct": 7.455012853470437,
-      "volume": 27320233,
+      "close": 46.2,
+      "change_pct": 10.000000000000005,
+      "volume": 10068884,
       "reasons": [
-        "站上MA20(193.47)",
+        "站上MA20(38.80)",
         "MACD動能轉強",
-        "RSI健康(48.6)",
+        "上漲放量",
         "多方K線:大紅K"
       ],
       "patterns": [
@@ -756,17 +415,35 @@
       ]
     },
     {
-      "symbol": "2317",
-      "name": "鴻海",
+      "symbol": "6697",
+      "name": "東捷資訊",
+      "market": "TPEx",
+      "score": 5,
+      "close": 70.1,
+      "change_pct": 9.874608150470216,
+      "volume": 9706678,
+      "reasons": [
+        "站上MA20(58.23)",
+        "MACD動能轉強",
+        "RSI健康(69.1)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "6919",
+      "name": "康霈*",
       "market": "TWSE",
       "score": 5,
-      "close": 228.0,
-      "change_pct": 1.7857142857142856,
-      "volume": 25685567,
+      "close": 82.0,
+      "change_pct": 9.919571045576415,
+      "volume": 8312292,
       "reasons": [
-        "站上MA20(224.88)",
+        "站上MA20(70.72)",
         "MACD動能轉強",
-        "RSI健康(44.0)",
+        "RSI健康(68.7)",
         "多方K線:大紅K"
       ],
       "patterns": [
@@ -778,83 +455,408 @@
       "name": "聯茂",
       "market": "TWSE",
       "score": 5,
-      "close": 567.0,
-      "change_pct": 9.883720930232558,
-      "volume": 24243931,
+      "close": 517.0,
+      "change_pct": 9.883103081827842,
+      "volume": 8240211,
       "reasons": [
-        "站上MA20(467.80)",
+        "站上MA20(469.75)",
         "MACD動能轉強",
-        "RSI健康(53.3)",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "2308",
-      "name": "台達電",
-      "market": "TWSE",
-      "score": 5,
-      "close": 1235.0,
-      "change_pct": 9.777777777777779,
-      "volume": 21093781,
-      "reasons": [
-        "站上MA20(1123.25)",
-        "MACD動能轉強",
-        "RSI健康(49.7)",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "6274",
-      "name": "台燿",
-      "market": "TPEx",
-      "score": 5,
-      "close": 862.0,
-      "change_pct": 9.948979591836734,
-      "volume": 20747276,
-      "reasons": [
-        "站上MA20(829.40)",
-        "MACD動能轉強",
-        "RSI健康(42.7)",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "3231",
-      "name": "緯創",
-      "market": "TWSE",
-      "score": 5,
-      "close": 167.0,
-      "change_pct": 1.2121212121212122,
-      "volume": 20368502,
-      "reasons": [
-        "站上MA20(162.72)",
-        "MACD動能轉強",
-        "RSI健康(47.8)",
+        "RSI健康(61.6)",
         "多方K線:錘子線"
       ],
       "patterns": [
+        "十字星",
         "錘子線"
       ]
     },
     {
-      "symbol": "6190",
-      "name": "萬泰科",
+      "symbol": "4526",
+      "name": "東台",
+      "market": "TWSE",
+      "score": 5,
+      "close": 36.5,
+      "change_pct": 9.939759036144569,
+      "volume": 7287806,
+      "reasons": [
+        "站上MA20(36.41)",
+        "MACD動能轉強",
+        "RSI健康(57.4)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "2049",
+      "name": "上銀",
+      "market": "TWSE",
+      "score": 5,
+      "close": 320.5,
+      "change_pct": 9.948542024013722,
+      "volume": 6322254,
+      "reasons": [
+        "站上MA20(290.55)",
+        "MACD動能轉強",
+        "RSI健康(63.2)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "3324",
+      "name": "雙鴻",
       "market": "TPEx",
       "score": 5,
-      "close": 79.2,
-      "change_pct": 10.000000000000004,
-      "volume": 20360573,
+      "close": 863.0,
+      "change_pct": 9.936305732484078,
+      "volume": 4597001,
       "reasons": [
-        "站上MA20(62.68)",
+        "站上MA20(851.00)",
+        "MACD動能轉強",
+        "RSI健康(54.8)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "3594",
+      "name": "磐儀",
+      "market": "TPEx",
+      "score": 5,
+      "close": 49.3,
+      "change_pct": 9.921962095875148,
+      "volume": 4349835,
+      "reasons": [
+        "站上MA20(40.27)",
+        "MACD動能轉強",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "3022",
+      "name": "威強電",
+      "market": "TWSE",
+      "score": 5,
+      "close": 87.3,
+      "change_pct": 9.94962216624686,
+      "volume": 4226512,
+      "reasons": [
+        "站上MA20(73.45)",
+        "MACD動能轉強",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "2305",
+      "name": "全友",
+      "market": "TWSE",
+      "score": 5,
+      "close": 32.9,
+      "change_pct": 9.849749582637727,
+      "volume": 3172007,
+      "reasons": [
+        "站上MA20(31.58)",
+        "MACD動能轉強",
+        "RSI健康(56.1)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "3081",
+      "name": "聯亞",
+      "market": "TPEx",
+      "score": 5,
+      "close": 1560.0,
+      "change_pct": 9.859154929577464,
+      "volume": 3019458,
+      "reasons": [
+        "站上MA20(1542.50)",
+        "MACD動能轉強",
+        "RSI健康(55.5)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "5258",
+      "name": "虹堡",
+      "market": "TWSE",
+      "score": 5,
+      "close": 51.8,
+      "change_pct": 9.9787685774947,
+      "volume": 2801316,
+      "reasons": [
+        "站上MA20(41.99)",
+        "MACD動能轉強",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "2451",
+      "name": "創見",
+      "market": "TWSE",
+      "score": 5,
+      "close": 264.5,
+      "change_pct": 9.97920997920998,
+      "volume": 2623043,
+      "reasons": [
+        "站上MA20(234.65)",
+        "MACD動能轉強",
+        "RSI健康(60.5)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "3532",
+      "name": "台勝科",
+      "market": "TWSE",
+      "score": 5,
+      "close": 189.0,
+      "change_pct": 9.883720930232558,
+      "volume": 2606200,
+      "reasons": [
+        "站上MA20(187.50)",
+        "MACD動能轉強",
+        "RSI健康(52.3)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "6415",
+      "name": "矽力*-KY",
+      "market": "TWSE",
+      "score": 5,
+      "close": 339.5,
+      "change_pct": 9.870550161812297,
+      "volume": 2186359,
+      "reasons": [
+        "站上MA20(318.27)",
+        "MACD動能轉強",
+        "RSI健康(53.5)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "3653",
+      "name": "健策",
+      "market": "TWSE",
+      "score": 5,
+      "close": 5505.0,
+      "change_pct": 9.990009990009991,
+      "volume": 2028910,
+      "reasons": [
+        "站上MA20(4776.50)",
+        "MACD動能轉強",
+        "RSI健康(57.3)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "3441",
+      "name": "聯一光",
+      "market": "TPEx",
+      "score": 5,
+      "close": 159.5,
+      "change_pct": 10.0,
+      "volume": 1929525,
+      "reasons": [
+        "站上MA20(149.53)",
+        "MACD動能轉強",
+        "RSI健康(53.1)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "6188",
+      "name": "廣明",
+      "market": "TPEx",
+      "score": 5,
+      "close": 50.9,
+      "change_pct": 9.816612729234082,
+      "volume": 1697879,
+      "reasons": [
+        "站上MA20(46.50)",
+        "MACD動能轉強",
+        "RSI健康(62.6)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "1597",
+      "name": "直得",
+      "market": "TWSE",
+      "score": 5,
+      "close": 116.0,
+      "change_pct": 9.95260663507109,
+      "volume": 1552569,
+      "reasons": [
+        "站上MA20(105.50)",
+        "MACD動能轉強",
+        "RSI健康(63.8)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "8088",
+      "name": "品安",
+      "market": "TPEx",
+      "score": 5,
+      "close": 38.6,
+      "change_pct": 9.971509971509972,
+      "volume": 1246955,
+      "reasons": [
+        "站上MA20(31.81)",
+        "MACD動能轉強",
+        "RSI健康(67.6)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "7610",
+      "name": "聯友金屬-創",
+      "market": "TWSE",
+      "score": 5,
+      "close": 786.0,
+      "change_pct": 9.93006993006993,
+      "volume": 1118761,
+      "reasons": [
+        "站上MA20(786.00)",
+        "MACD動能轉強",
+        "RSI健康(50.8)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "7710",
+      "name": "東擎科技",
+      "market": "TWSE",
+      "score": 5,
+      "close": 121.0,
+      "change_pct": 10.0,
+      "volume": 1074714,
+      "reasons": [
+        "站上MA20(103.68)",
+        "MACD動能轉強",
+        "上漲放量",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "8374",
+      "name": "羅昇",
+      "market": "TWSE",
+      "score": 5,
+      "close": 67.6,
+      "change_pct": 9.918699186991873,
+      "volume": 1072826,
+      "reasons": [
+        "站上MA20(58.48)",
+        "MACD動能轉強",
+        "RSI健康(67.4)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "6451",
+      "name": "訊芯-KY",
+      "market": "TWSE",
+      "score": 5,
+      "close": 210.5,
+      "change_pct": 9.921671018276761,
+      "volume": 1025791,
+      "reasons": [
+        "站上MA20(210.30)",
+        "MACD動能轉強",
+        "RSI健康(54.7)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "4561",
+      "name": "健椿",
+      "market": "TPEx",
+      "score": 5,
+      "close": 44.85,
+      "change_pct": 9.926470588235286,
+      "volume": 922818,
+      "reasons": [
+        "站上MA20(40.63)",
+        "MACD動能轉強",
+        "RSI健康(60.7)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "6533",
+      "name": "晶心科",
+      "market": "TWSE",
+      "score": 5,
+      "close": 234.5,
+      "change_pct": 9.836065573770492,
+      "volume": 824002,
+      "reasons": [
+        "站上MA20(217.30)",
         "MACD動能轉強",
         "RSI健康(59.8)",
         "多方K線:大紅K"
@@ -864,53 +866,17 @@
       ]
     },
     {
-      "symbol": "6182",
-      "name": "合晶",
-      "market": "TPEx",
-      "score": 5,
-      "close": 74.1,
-      "change_pct": 4.809052333804818,
-      "volume": 18919738,
-      "reasons": [
-        "站上MA20(70.36)",
-        "MACD動能轉強",
-        "RSI健康(42.0)",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "8358",
-      "name": "金居",
-      "market": "TPEx",
-      "score": 5,
-      "close": 344.0,
-      "change_pct": 9.904153354632587,
-      "volume": 18452174,
-      "reasons": [
-        "站上MA20(308.18)",
-        "MACD動能轉強",
-        "RSI健康(44.6)",
-        "多方K線:大紅K"
-      ],
-      "patterns": [
-        "大紅K"
-      ]
-    },
-    {
-      "symbol": "2603",
-      "name": "長榮",
+      "symbol": "6933",
+      "name": "AMAX-KY",
       "market": "TWSE",
       "score": 5,
-      "close": 269.5,
-      "change_pct": 5.2734375,
-      "volume": 17803438,
+      "close": 265.0,
+      "change_pct": 9.95850622406639,
+      "volume": 813272,
       "reasons": [
-        "站上MA20(252.30)",
+        "站上MA20(254.25)",
         "MACD動能轉強",
-        "RSI健康(57.2)",
+        "RSI健康(54.5)",
         "多方K線:大紅K"
       ],
       "patterns": [
@@ -918,17 +884,35 @@
       ]
     },
     {
-      "symbol": "6285",
-      "name": "啟碁",
+      "symbol": "3533",
+      "name": "嘉澤",
       "market": "TWSE",
       "score": 5,
-      "close": 220.5,
-      "change_pct": 5.755395683453238,
-      "volume": 15466858,
+      "close": 1725.0,
+      "change_pct": 9.872611464968154,
+      "volume": 806114,
       "reasons": [
-        "站上MA20(191.97)",
+        "站上MA20(1548.75)",
         "MACD動能轉強",
-        "RSI健康(58.0)",
+        "RSI健康(59.1)",
+        "多方K線:大紅K"
+      ],
+      "patterns": [
+        "大紅K"
+      ]
+    },
+    {
+      "symbol": "2467",
+      "name": "志聖",
+      "market": "TWSE",
+      "score": 5,
+      "close": 277.0,
+      "change_pct": 9.920634920634921,
+      "volume": 757449,
+      "reasons": [
+        "站上MA20(256.25)",
+        "MACD動能轉強",
+        "RSI健康(57.3)",
         "多方K線:大紅K"
       ],
       "patterns": [
@@ -939,31 +923,15 @@
   "groups": {
     "volume": [
       {
-        "symbol": "1802",
-        "name": "台玻",
+        "symbol": "2891",
+        "name": "中信金",
         "market": "TWSE",
         "score": 2,
-        "close": 68.7,
-        "change_pct": 3.933434190620263,
-        "volume": 249170116,
+        "close": 54.6,
+        "change_pct": null,
+        "volume": 202202779,
         "reasons": [
-          "站上MA20(66.00)",
-          "MACD動能轉強"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "2367",
-        "name": "燿華",
-        "market": "TWSE",
-        "score": 4,
-        "close": 46.0,
-        "change_pct": 1.4332965821389163,
-        "volume": 110145809,
-        "reasons": [
-          "站上MA20(36.49)",
           "MACD動能轉強",
-          "RSI健康(58.1)",
           "上漲放量"
         ],
         "patterns": []
@@ -972,265 +940,27 @@
         "symbol": "2409",
         "name": "友達",
         "market": "TWSE",
-        "score": 3,
-        "close": 26.8,
-        "change_pct": 3.4749034749034693,
-        "volume": 96043339,
+        "score": 2,
+        "close": 22.95,
+        "change_pct": 2.2271714922048997,
+        "volume": 131433585,
         "reasons": [
-          "站上MA20(26.63)",
           "MACD動能轉強",
-          "RSI健康(40.2)"
+          "RSI健康(42.2)"
         ],
         "patterns": []
-      },
-      {
-        "symbol": "1815",
-        "name": "富喬",
-        "market": "TPEx",
-        "score": 6,
-        "close": 132.5,
-        "change_pct": 9.95850622406639,
-        "volume": 95351871,
-        "reasons": [
-          "站上MA20(119.62)",
-          "MACD動能轉強",
-          "RSI健康(46.1)",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
       },
       {
         "symbol": "0050",
         "name": "元大台灣50",
         "market": "TWSE",
-        "score": 5,
-        "close": 99.2,
-        "change_pct": 1.9527235354573544,
-        "volume": 94145212,
-        "reasons": [
-          "站上MA20(95.25)",
-          "MACD動能轉強",
-          "RSI健康(46.4)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "2891",
-        "name": "中信金",
-        "market": "TWSE",
-        "score": 0,
-        "close": 65.2,
-        "change_pct": -1.9548872180451087,
-        "volume": 93680813,
-        "reasons": [],
-        "patterns": []
-      },
-      {
-        "symbol": "2890",
-        "name": "永豐金",
-        "market": "TWSE",
-        "score": 1,
-        "close": 39.0,
-        "change_pct": 2.631578947368421,
-        "volume": 92049845,
-        "reasons": [
-          "MACD動能轉強"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "1303",
-        "name": "南亞",
-        "market": "TWSE",
-        "score": 5,
-        "close": 274.5,
-        "change_pct": 8.070866141732283,
-        "volume": 91532786,
-        "reasons": [
-          "站上MA20(258.32)",
-          "MACD動能轉強",
-          "RSI健康(43.9)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "2313",
-        "name": "華通",
-        "market": "TWSE",
         "score": 4,
-        "close": 235.5,
-        "change_pct": 4.20353982300885,
-        "volume": 84403066,
-        "reasons": [
-          "站上MA20(185.62)",
-          "MACD動能轉強",
-          "RSI健康(58.6)",
-          "上漲放量"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "2355",
-        "name": "敬鵬",
-        "market": "TWSE",
-        "score": 3,
-        "close": 76.7,
-        "change_pct": 9.885386819484248,
-        "volume": 84209840,
-        "reasons": [
-          "站上MA20(58.96)",
-          "MACD動能轉強",
-          "RSI健康(58.6)"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "2892",
-        "name": "第一金",
-        "market": "TWSE",
-        "score": 1,
-        "close": 37.9,
-        "change_pct": null,
-        "volume": 83330987,
-        "reasons": [
-          "MACD動能轉強"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "3481",
-        "name": "群創",
-        "market": "TWSE",
-        "score": 5,
-        "close": 37.0,
-        "change_pct": 3.932584269662917,
-        "volume": 79943908,
-        "reasons": [
-          "站上MA20(35.44)",
-          "MACD動能轉強",
-          "RSI健康(44.4)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "2882",
-        "name": "國泰金",
-        "market": "TWSE",
-        "score": 0,
-        "close": 100.5,
-        "change_pct": -1.4705882352941175,
-        "volume": 78094534,
-        "reasons": [],
-        "patterns": []
-      },
-      {
-        "symbol": "6443",
-        "name": "元晶",
-        "market": "TWSE",
-        "score": 3,
-        "close": 29.15,
-        "change_pct": 1.03986135181976,
-        "volume": 71546871,
-        "reasons": [
-          "站上MA20(25.96)",
-          "MACD動能轉強",
-          "RSI健康(55.7)"
-        ],
-        "patterns": [
-          "十字星"
-        ]
-      },
-      {
-        "symbol": "2303",
-        "name": "聯電",
-        "market": "TWSE",
-        "score": 5,
-        "close": 94.7,
-        "change_pct": 1.937567276641547,
-        "volume": 66930530,
-        "reasons": [
-          "站上MA20(93.40)",
-          "MACD動能轉強",
-          "RSI健康(44.6)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "2887",
-        "name": "台新新光金",
-        "market": "TWSE",
-        "score": 3,
-        "close": 33.85,
-        "change_pct": -0.14749262536872318,
-        "volume": 66262050,
+        "close": 89.95,
+        "change_pct": 3.988439306358385,
+        "volume": 126605268,
         "reasons": [
           "MACD動能轉強",
-          "多方K線:錘子線"
-        ],
-        "patterns": [
-          "十字星",
-          "錘子線"
-        ]
-      },
-      {
-        "symbol": "3105",
-        "name": "穩懋",
-        "market": "TPEx",
-        "score": 6,
-        "close": 612.0,
-        "change_pct": 8.51063829787234,
-        "volume": 54484030,
-        "reasons": [
-          "站上MA20(478.12)",
-          "MACD動能轉強",
-          "RSI健康(54.3)",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "2886",
-        "name": "兆豐金",
-        "market": "TWSE",
-        "score": 1,
-        "close": 48.0,
-        "change_pct": -2.0408163265306123,
-        "volume": 53413866,
-        "reasons": [
-          "MACD動能轉強"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "6770",
-        "name": "力積電",
-        "market": "TWSE",
-        "score": 5,
-        "close": 54.8,
-        "change_pct": 3.787878787878788,
-        "volume": 51388530,
-        "reasons": [
-          "站上MA20(53.00)",
-          "MACD動能轉強",
-          "RSI健康(47.3)",
+          "RSI健康(46.0)",
           "多方K線:大紅K"
         ],
         "patterns": [
@@ -1241,14 +971,104 @@
         "symbol": "2344",
         "name": "華邦電",
         "market": "TWSE",
-        "score": 3,
-        "close": 120.0,
-        "change_pct": 5.263157894736842,
-        "volume": 50526941,
+        "score": 4,
+        "close": 112.5,
+        "change_pct": 9.75609756097561,
+        "volume": 121057792,
         "reasons": [
-          "站上MA20(113.41)",
+          "站上MA20(106.53)",
           "MACD動能轉強",
-          "RSI健康(47.6)"
+          "RSI健康(55.5)",
+          "上漲放量"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "2313",
+        "name": "華通",
+        "market": "TWSE",
+        "score": 3,
+        "close": 186.0,
+        "change_pct": 6.896551724137931,
+        "volume": 110969080,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(50.4)",
+          "上漲放量"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "3481",
+        "name": "群創",
+        "market": "TWSE",
+        "score": 2,
+        "close": 32.05,
+        "change_pct": 1.4240506329113902,
+        "volume": 95937312,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(48.8)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "2303",
+        "name": "聯電",
+        "market": "TWSE",
+        "score": 2,
+        "close": 86.1,
+        "change_pct": 4.237288135593221,
+        "volume": 78204493,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(48.2)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "1303",
+        "name": "南亞",
+        "market": "TWSE",
+        "score": 4,
+        "close": 215.5,
+        "change_pct": 9.948979591836734,
+        "volume": 73187386,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(43.7)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "6770",
+        "name": "力積電",
+        "market": "TWSE",
+        "score": 2,
+        "close": 49.0,
+        "change_pct": 3.594080338266391,
+        "volume": 73060350,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(47.4)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "2355",
+        "name": "敬鵬",
+        "market": "TWSE",
+        "score": 3,
+        "close": 63.4,
+        "change_pct": 8.191126279863477,
+        "volume": 61049154,
+        "reasons": [
+          "站上MA20(62.83)",
+          "MACD動能轉強",
+          "RSI健康(54.3)"
         ],
         "patterns": []
       },
@@ -1257,28 +1077,40 @@
         "name": "華經",
         "market": "TWSE",
         "score": 3,
-        "close": 75.7,
-        "change_pct": 9.86937590711175,
-        "volume": 43641847,
+        "close": 74.3,
+        "change_pct": 5.091937765205084,
+        "volume": 59602985,
         "reasons": [
-          "站上MA20(67.67)",
+          "站上MA20(69.52)",
           "MACD動能轉強",
-          "RSI健康(51.2)"
+          "RSI健康(64.6)"
         ],
         "patterns": []
       },
       {
-        "symbol": "2327",
-        "name": "國巨*",
+        "symbol": "2883",
+        "name": "凱基金",
         "market": "TWSE",
-        "score": 5,
-        "close": 399.5,
-        "change_pct": 6.8181818181818175,
-        "volume": 41663485,
+        "score": 1,
+        "close": 27.25,
+        "change_pct": 1.301115241635693,
+        "volume": 57485775,
         "reasons": [
-          "站上MA20(366.32)",
+          "MACD動能轉強"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "1802",
+        "name": "台玻",
+        "market": "TWSE",
+        "score": 4,
+        "close": 58.6,
+        "change_pct": 9.943714821763598,
+        "volume": 56749559,
+        "reasons": [
           "MACD動能轉強",
-          "RSI健康(48.1)",
+          "RSI健康(52.2)",
           "多方K線:大紅K"
         ],
         "patterns": [
@@ -1286,89 +1118,194 @@
         ]
       },
       {
-        "symbol": "3037",
-        "name": "欣興",
+        "symbol": "2408",
+        "name": "南亞科",
         "market": "TWSE",
-        "score": 3,
-        "close": 826.0,
-        "change_pct": 8.827404479578393,
-        "volume": 40099521,
+        "score": 5,
+        "close": 317.5,
+        "change_pct": 5.833333333333333,
+        "volume": 53617991,
         "reasons": [
-          "站上MA20(700.65)",
+          "站上MA20(316.35)",
           "MACD動能轉強",
-          "RSI健康(53.0)"
+          "RSI健康(52.0)",
+          "多方K線:錘子線"
         ],
-        "patterns": []
+        "patterns": [
+          "錘子線"
+        ]
       },
       {
-        "symbol": "2324",
-        "name": "仁寶",
+        "symbol": "2471",
+        "name": "資通",
         "market": "TWSE",
-        "score": 1,
-        "close": 26.85,
-        "change_pct": 2.4809160305343454,
-        "volume": 38912990,
+        "score": 2,
+        "close": 99.2,
+        "change_pct": -1.7821782178217793,
+        "volume": 52200560,
         "reasons": [
+          "站上MA20(76.20)",
           "MACD動能轉強"
         ],
         "patterns": []
       },
       {
-        "symbol": "4526",
-        "name": "東台",
+        "symbol": "2887",
+        "name": "台新新光金",
         "market": "TWSE",
-        "score": 2,
-        "close": 43.8,
-        "change_pct": 2.696365767878074,
-        "volume": 38717164,
+        "score": 3,
+        "close": 29.9,
+        "change_pct": 1.873935264054517,
+        "volume": 49441743,
         "reasons": [
           "MACD動能轉強",
+          "多方K線:晨星"
+        ],
+        "patterns": [
+          "晨星"
+        ]
+      },
+      {
+        "symbol": "2327",
+        "name": "國巨*",
+        "market": "TWSE",
+        "score": 4,
+        "close": 351.0,
+        "change_pct": 4.3090638930163445,
+        "volume": 46374540,
+        "reasons": [
+          "站上MA20(348.57)",
+          "MACD動能轉強",
+          "RSI健康(51.7)",
           "上漲放量"
         ],
         "patterns": []
+      },
+      {
+        "symbol": "3231",
+        "name": "緯創",
+        "market": "TWSE",
+        "score": 3,
+        "close": 144.0,
+        "change_pct": 0.6993006993006993,
+        "volume": 44134896,
+        "reasons": [
+          "MACD動能轉強",
+          "多方K線:錘子線"
+        ],
+        "patterns": [
+          "錘子線"
+        ]
+      },
+      {
+        "symbol": "2618",
+        "name": "長榮航",
+        "market": "TWSE",
+        "score": 5,
+        "close": 45.6,
+        "change_pct": 2.818489289740699,
+        "volume": 43990184,
+        "reasons": [
+          "站上MA20(45.40)",
+          "MACD動能轉強",
+          "RSI健康(50.4)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
       },
       {
         "symbol": "3715",
         "name": "定穎投控",
         "market": "TWSE",
         "score": 3,
-        "close": 172.0,
-        "change_pct": 6.172839506172839,
-        "volume": 36775730,
+        "close": 170.0,
+        "change_pct": 6.583072100313479,
+        "volume": 37940331,
         "reasons": [
-          "站上MA20(135.69)",
+          "站上MA20(149.15)",
           "MACD動能轉強",
-          "RSI健康(61.4)"
+          "RSI健康(62.8)"
         ],
         "patterns": []
       },
       {
-        "symbol": "2408",
-        "name": "南亞科",
-        "market": "TWSE",
-        "score": 3,
-        "close": 369.0,
-        "change_pct": 3.2167832167832167,
-        "volume": 36652559,
-        "reasons": [
-          "站上MA20(335.77)",
-          "MACD動能轉強",
-          "RSI健康(48.7)"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "6282",
-        "name": "康舒",
+        "symbol": "0056",
+        "name": "元大高股息",
         "market": "TWSE",
         "score": 4,
-        "close": 36.9,
-        "change_pct": -3.149606299212606,
-        "volume": 36540543,
+        "close": 45.31,
+        "change_pct": 2.580937287751869,
+        "volume": 37345103,
         "reasons": [
-          "站上MA20(32.12)",
           "MACD動能轉強",
-          "RSI健康(54.7)",
+          "RSI健康(43.5)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "3036",
+        "name": "文曄",
+        "market": "TWSE",
+        "score": 4,
+        "close": 186.0,
+        "change_pct": 4.788732394366197,
+        "volume": 36181191,
+        "reasons": [
+          "站上MA20(168.35)",
+          "MACD動能轉強",
+          "RSI健康(59.7)",
+          "上漲放量"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "3702",
+        "name": "大聯大",
+        "market": "TWSE",
+        "score": 4,
+        "close": 84.7,
+        "change_pct": 1.8028846153846152,
+        "volume": 35660000,
+        "reasons": [
+          "站上MA20(79.40)",
+          "MACD動能轉強",
+          "RSI健康(64.2)",
+          "上漲放量"
+        ],
+        "patterns": [
+          "十字星"
+        ]
+      },
+      {
+        "symbol": "2330",
+        "name": "台積電",
+        "market": "TWSE",
+        "score": 2,
+        "close": 2090.0,
+        "change_pct": 3.4653465346534658,
+        "volume": 34041689,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(42.7)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "6614",
+        "name": "資拓宏宇",
+        "market": "TWSE",
+        "score": 3,
+        "close": 81.6,
+        "change_pct": 9.973045822102435,
+        "volume": 33280094,
+        "reasons": [
+          "站上MA20(53.78)",
+          "MACD動能轉強",
           "上漲放量"
         ],
         "patterns": []
@@ -1377,65 +1314,105 @@
         "symbol": "2337",
         "name": "旺宏",
         "market": "TWSE",
-        "score": 3,
-        "close": 74.3,
-        "change_pct": 4.647887323943658,
-        "volume": 32623914,
+        "score": 2,
+        "close": 63.5,
+        "change_pct": 4.440789473684215,
+        "volume": 32797947,
         "reasons": [
-          "站上MA20(71.53)",
           "MACD動能轉強",
-          "RSI健康(45.3)"
+          "RSI健康(47.8)"
         ],
         "patterns": []
       },
       {
-        "symbol": "3189",
-        "name": "景碩",
-        "market": "TWSE",
-        "score": 3,
-        "close": 620.0,
-        "change_pct": 6.896551724137931,
-        "volume": 31878229,
-        "reasons": [
-          "站上MA20(590.88)",
-          "MACD動能轉強",
-          "RSI健康(45.4)"
-        ],
+        "symbol": "8932",
+        "name": "智通*",
+        "market": "TPEx",
+        "score": 0,
+        "close": 32.7,
+        "change_pct": -2.9673590504451037,
+        "volume": 30193895,
+        "reasons": [],
         "patterns": []
       },
       {
-        "symbol": "2883",
-        "name": "凱基金",
+        "symbol": "4958",
+        "name": "臻鼎-KY",
         "market": "TWSE",
-        "score": -1,
-        "close": 30.3,
-        "change_pct": -1.4634146341463392,
-        "volume": 31152944,
+        "score": 4,
+        "close": 309.0,
+        "change_pct": 8.611599297012303,
+        "volume": 29983709,
         "reasons": [
           "MACD動能轉強",
-          "空方K線:大綠K、黃昏星"
+          "RSI健康(43.1)",
+          "多方K線:大紅K"
         ],
         "patterns": [
-          "大綠K",
-          "黃昏星"
+          "大紅K"
         ]
       },
       {
-        "symbol": "6140",
-        "name": "訊達",
-        "market": "TPEx",
-        "score": 4,
-        "close": 39.5,
-        "change_pct": 3.2679738562091507,
-        "volume": 30875332,
+        "symbol": "4916",
+        "name": "事欣科",
+        "market": "TWSE",
+        "score": 3,
+        "close": 112.0,
+        "change_pct": 6.666666666666667,
+        "volume": 29778145,
         "reasons": [
-          "站上MA20(30.32)",
+          "站上MA20(102.88)",
           "MACD動能轉強",
-          "RSI健康(61.6)",
-          "上漲放量"
+          "RSI健康(57.5)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "2881",
+        "name": "富邦金",
+        "market": "TWSE",
+        "score": 3,
+        "close": 130.5,
+        "change_pct": 6.530612244897959,
+        "volume": 29388905,
+        "reasons": [
+          "MACD動能轉強",
+          "多方K線:大紅K"
         ],
         "patterns": [
-          "十字星"
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "3704",
+        "name": "合勤控",
+        "market": "TWSE",
+        "score": 1,
+        "close": 47.6,
+        "change_pct": 6.846240179573505,
+        "volume": 28449216,
+        "reasons": [
+          "站上MA20(37.95)",
+          "MACD動能轉強",
+          "RSI過熱(84.1)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "3037",
+        "name": "欣興",
+        "market": "TWSE",
+        "score": 4,
+        "close": 656.0,
+        "change_pct": 9.882747068676718,
+        "volume": 28436435,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(50.9)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
         ]
       },
       {
@@ -1443,9 +1420,9 @@
         "name": "玉山金",
         "market": "TWSE",
         "score": 3,
-        "close": 39.1,
-        "change_pct": null,
-        "volume": 30481639,
+        "close": 37.95,
+        "change_pct": 1.4705882352941098,
+        "volume": 26712928,
         "reasons": [
           "MACD動能轉強",
           "多方K線:錘子線"
@@ -1456,32 +1433,424 @@
         ]
       },
       {
-        "symbol": "4916",
-        "name": "事欣科",
+        "symbol": "3189",
+        "name": "景碩",
+        "market": "TWSE",
+        "score": 4,
+        "close": 446.5,
+        "change_pct": 9.975369458128078,
+        "volume": 26373623,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(40.6)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "6285",
+        "name": "啟碁",
         "market": "TWSE",
         "score": 3,
-        "close": 112.5,
-        "change_pct": 3.211009174311927,
-        "volume": 28517779,
+        "close": 255.5,
+        "change_pct": 9.89247311827957,
+        "volume": 25847385,
         "reasons": [
-          "站上MA20(99.57)",
+          "站上MA20(204.45)",
           "MACD動能轉強",
-          "RSI健康(50.0)"
+          "RSI健康(68.2)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "2317",
+        "name": "鴻海",
+        "market": "TWSE",
+        "score": 2,
+        "close": 216.0,
+        "change_pct": 1.8867924528301887,
+        "volume": 25457594,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(47.5)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "0052",
+        "name": "富邦科技",
+        "market": "TWSE",
+        "score": 4,
+        "close": 52.35,
+        "change_pct": 4.282868525896411,
+        "volume": 24762178,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(47.0)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "1301",
+        "name": "台塑",
+        "market": "TWSE",
+        "score": 4,
+        "close": 57.6,
+        "change_pct": 6.273062730627303,
+        "volume": 24656120,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(44.2)",
+          "多方K線:大紅K、晨星"
+        ],
+        "patterns": [
+          "大紅K",
+          "晨星"
+        ]
+      },
+      {
+        "symbol": "2890",
+        "name": "永豐金",
+        "market": "TWSE",
+        "score": 2,
+        "close": 35.8,
+        "change_pct": 3.318903318903315,
+        "volume": 24493415,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(52.7)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "1815",
+        "name": "富喬",
+        "market": "TPEx",
+        "score": 4,
+        "close": 106.5,
+        "change_pct": 9.793814432989691,
+        "volume": 23735698,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(51.7)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "5314",
+        "name": "世紀*",
+        "market": "TPEx",
+        "score": 3,
+        "close": 21.0,
+        "change_pct": 0.2386634844868769,
+        "volume": 23620896,
+        "reasons": [
+          "站上MA20(20.49)",
+          "MACD動能轉強",
+          "RSI健康(55.7)"
         ],
         "patterns": [
           "十字星"
         ]
       },
       {
-        "symbol": "2301",
-        "name": "光寶科",
+        "symbol": "2892",
+        "name": "第一金",
+        "market": "TWSE",
+        "score": 2,
+        "close": 34.25,
+        "change_pct": -0.7246376811594203,
+        "volume": 23503354,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(41.9)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "2374",
+        "name": "佳能",
         "market": "TWSE",
         "score": 5,
-        "close": 230.0,
-        "change_pct": 9.785202863961814,
-        "volume": 28348950,
+        "close": 58.6,
+        "change_pct": 8.921933085501852,
+        "volume": 22945609,
         "reasons": [
-          "站上MA20(209.10)",
+          "站上MA20(48.05)",
+          "MACD動能轉強",
+          "RSI健康(68.7)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "3105",
+        "name": "穩懋",
+        "market": "TPEx",
+        "score": 5,
+        "close": 585.0,
+        "change_pct": 9.962406015037594,
+        "volume": 22367786,
+        "reasons": [
+          "站上MA20(509.02)",
+          "MACD動能轉強",
+          "RSI健康(64.8)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "2324",
+        "name": "仁寶",
+        "market": "TWSE",
+        "score": 1,
+        "close": 24.8,
+        "change_pct": 1.8480492813141653,
+        "volume": 22071963,
+        "reasons": [
+          "MACD動能轉強"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "2882",
+        "name": "國泰金",
+        "market": "TWSE",
+        "score": 1,
+        "close": 94.5,
+        "change_pct": 4.074889867841413,
+        "volume": 21139867,
+        "reasons": [
+          "MACD動能轉強"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "2886",
+        "name": "兆豐金",
+        "market": "TWSE",
+        "score": 0,
+        "close": 46.2,
+        "change_pct": -1.5974440894568689,
+        "volume": 21030115,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(45.6)",
+          "空方K線:大綠K"
+        ],
+        "patterns": [
+          "大綠K"
+        ]
+      },
+      {
+        "symbol": "2880",
+        "name": "華南金",
+        "market": "TWSE",
+        "score": 0,
+        "close": 38.3,
+        "change_pct": -1.794871794871802,
+        "volume": 20860273,
+        "reasons": [],
+        "patterns": []
+      },
+      {
+        "symbol": "1605",
+        "name": "華新",
+        "market": "TWSE",
+        "score": 4,
+        "close": 29.15,
+        "change_pct": 4.293381037567082,
+        "volume": 20669705,
+        "reasons": [
+          "站上MA20(28.88)",
+          "MACD動能轉強",
+          "RSI健康(50.9)",
+          "上漲放量"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "3260",
+        "name": "威剛",
+        "market": "TPEx",
+        "score": 4,
+        "close": 313.0,
+        "change_pct": 7.74526678141136,
+        "volume": 20473659,
+        "reasons": [
+          "站上MA20(269.98)",
+          "MACD動能轉強",
+          "RSI健康(62.9)",
+          "上漲放量"
+        ],
+        "patterns": []
+      }
+    ],
+    "gainers": [
+      {
+        "symbol": "2061",
+        "name": "風青",
+        "market": "TPEx",
+        "score": 4,
+        "close": 40.7,
+        "change_pct": 10.000000000000007,
+        "volume": 2967088,
+        "reasons": [
+          "MACD動能轉強",
+          "上漲放量",
+          "多方K線:大紅K、晨星"
+        ],
+        "patterns": [
+          "大紅K",
+          "晨星"
+        ]
+      },
+      {
+        "symbol": "2365",
+        "name": "昆盈",
+        "market": "TWSE",
+        "score": 6,
+        "close": 23.1,
+        "change_pct": 10.000000000000005,
+        "volume": 2571604,
+        "reasons": [
+          "站上MA20(20.96)",
+          "MACD動能轉強",
+          "RSI健康(62.5)",
+          "上漲放量",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "6949",
+        "name": "沛爾*-創",
+        "market": "TWSE",
+        "score": 5,
+        "close": 46.2,
+        "change_pct": 10.000000000000005,
+        "volume": 10068884,
+        "reasons": [
+          "站上MA20(38.80)",
+          "MACD動能轉強",
+          "上漲放量",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "5212",
+        "name": "凌網",
+        "market": "TPEx",
+        "score": 5,
+        "close": 57.2,
+        "change_pct": 10.000000000000005,
+        "volume": 738955,
+        "reasons": [
+          "站上MA20(49.98)",
+          "MACD動能轉強",
+          "RSI健康(64.1)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "3026",
+        "name": "禾伸堂",
+        "market": "TWSE",
+        "score": 4,
+        "close": 368.5,
+        "change_pct": 10.0,
+        "volume": 11296777,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(52.4)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "6166",
+        "name": "凌華",
+        "market": "TWSE",
+        "score": 4,
+        "close": 115.5,
+        "change_pct": 10.0,
+        "volume": 4077959,
+        "reasons": [
+          "站上MA20(92.40)",
+          "MACD動能轉強",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "7710",
+        "name": "東擎科技",
+        "market": "TWSE",
+        "score": 5,
+        "close": 121.0,
+        "change_pct": 10.0,
+        "volume": 1074714,
+        "reasons": [
+          "站上MA20(103.68)",
+          "MACD動能轉強",
+          "上漲放量",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "3441",
+        "name": "聯一光",
+        "market": "TPEx",
+        "score": 5,
+        "close": 159.5,
+        "change_pct": 10.0,
+        "volume": 1929525,
+        "reasons": [
+          "站上MA20(149.53)",
+          "MACD動能轉強",
+          "RSI健康(53.1)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "4991",
+        "name": "環宇-KY",
+        "market": "TPEx",
+        "score": 4,
+        "close": 242.0,
+        "change_pct": 10.0,
+        "volume": 1770794,
+        "reasons": [
           "MACD動能轉強",
           "RSI健康(49.5)",
           "多方K線:大紅K"
@@ -1491,17 +1860,15 @@
         ]
       },
       {
-        "symbol": "2449",
-        "name": "京元電子",
-        "market": "TWSE",
-        "score": 5,
-        "close": 209.0,
-        "change_pct": 7.455012853470437,
-        "volume": 27320233,
+        "symbol": "6274",
+        "name": "台燿",
+        "market": "TPEx",
+        "score": 3,
+        "close": 627.0,
+        "change_pct": 10.0,
+        "volume": 3851548,
         "reasons": [
-          "站上MA20(193.47)",
           "MACD動能轉強",
-          "RSI健康(48.6)",
           "多方K線:大紅K"
         ],
         "patterns": [
@@ -1509,48 +1876,51 @@
         ]
       },
       {
-        "symbol": "3605",
-        "name": "宏致",
-        "market": "TWSE",
-        "score": 4,
-        "close": 125.5,
-        "change_pct": 9.606986899563319,
-        "volume": 26637814,
+        "symbol": "7819",
+        "name": "精誠金融",
+        "market": "TPEx",
+        "score": 5,
+        "close": 41.25,
+        "change_pct": 10.0,
+        "volume": 707388,
         "reasons": [
-          "站上MA20(107.88)",
+          "站上MA20(32.78)",
           "MACD動能轉強",
-          "RSI健康(49.1)",
+          "上漲放量",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "4577",
+        "name": "達航科技",
+        "market": "TPEx",
+        "score": 4,
+        "close": 96.8,
+        "change_pct": 9.999999999999996,
+        "volume": 1107976,
+        "reasons": [
+          "站上MA20(86.76)",
+          "MACD動能轉強",
+          "RSI健康(69.1)",
           "上漲放量"
         ],
         "patterns": []
       },
       {
-        "symbol": "2615",
-        "name": "萬海",
-        "market": "TWSE",
+        "symbol": "5490",
+        "name": "同亨",
+        "market": "TPEx",
         "score": 3,
-        "close": 106.5,
-        "change_pct": 1.4285714285714286,
-        "volume": 25845762,
+        "close": 48.4,
+        "change_pct": 9.999999999999996,
+        "volume": 5195656,
         "reasons": [
-          "站上MA20(103.96)",
+          "站上MA20(33.24)",
           "MACD動能轉強",
-          "RSI健康(48.9)"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "2317",
-        "name": "鴻海",
-        "market": "TWSE",
-        "score": 5,
-        "close": 228.0,
-        "change_pct": 1.7857142857142856,
-        "volume": 25685567,
-        "reasons": [
-          "站上MA20(224.88)",
-          "MACD動能轉強",
-          "RSI健康(44.0)",
+          "RSI過熱(90.3)",
           "多方K線:大紅K"
         ],
         "patterns": [
@@ -1558,416 +1928,89 @@
         ]
       },
       {
-        "symbol": "2330",
-        "name": "台積電",
-        "market": "TWSE",
-        "score": 3,
-        "close": 2315.0,
-        "change_pct": 0.21645021645021645,
-        "volume": 24847280,
-        "reasons": [
-          "站上MA20(2216.00)",
-          "MACD動能轉強",
-          "RSI健康(47.9)"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "6213",
-        "name": "聯茂",
-        "market": "TWSE",
-        "score": 5,
-        "close": 567.0,
-        "change_pct": 9.883720930232558,
-        "volume": 24243931,
-        "reasons": [
-          "站上MA20(467.80)",
-          "MACD動能轉強",
-          "RSI健康(53.3)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "2332",
-        "name": "友訊",
-        "market": "TWSE",
-        "score": 3,
-        "close": 18.35,
-        "change_pct": 1.1019283746556434,
-        "volume": 24223450,
-        "reasons": [
-          "站上MA20(16.38)",
-          "MACD動能轉強",
-          "RSI健康(54.3)"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "2485",
-        "name": "兆赫",
-        "market": "TWSE",
+        "symbol": "3259",
+        "name": "鑫創",
+        "market": "TPEx",
         "score": 4,
-        "close": 37.15,
-        "change_pct": 2.4827586206896513,
-        "volume": 24207584,
+        "close": 7.59,
+        "change_pct": 9.999999999999993,
+        "volume": 22322,
         "reasons": [
-          "站上MA20(29.80)",
+          "站上MA20(6.48)",
           "MACD動能轉強",
-          "RSI健康(59.0)",
-          "上漲放量"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "4958",
-        "name": "臻鼎-KY",
-        "market": "TWSE",
-        "score": 3,
-        "close": 425.0,
-        "change_pct": 4.166666666666666,
-        "volume": 23940792,
-        "reasons": [
-          "站上MA20(384.15)",
-          "MACD動能轉強",
-          "RSI健康(47.9)"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "2610",
-        "name": "華航",
-        "market": "TWSE",
-        "score": 0,
-        "close": 21.65,
-        "change_pct": -0.9153318077803172,
-        "volume": 23937282,
-        "reasons": [],
-        "patterns": []
-      },
-      {
-        "symbol": "2618",
-        "name": "長榮航",
-        "market": "TWSE",
-        "score": 2,
-        "close": 46.75,
-        "change_pct": -0.21344717182497633,
-        "volume": 22758660,
-        "reasons": [
-          "站上MA20(46.54)",
-          "RSI健康(47.6)"
+          "多方K線:大紅K、晨星"
         ],
         "patterns": [
-          "十字星"
+          "大紅K",
+          "晨星"
         ]
       },
       {
-        "symbol": "2881",
-        "name": "富邦金",
-        "market": "TWSE",
-        "score": 1,
-        "close": 136.0,
-        "change_pct": -1.4492753623188406,
-        "volume": 21917890,
+        "symbol": "5274",
+        "name": "信驊",
+        "market": "TPEx",
+        "score": 5,
+        "close": 12825.0,
+        "change_pct": 9.991423670668954,
+        "volume": 403901,
         "reasons": [
-          "MACD動能轉強"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "3576",
-        "name": "聯合再生",
-        "market": "TWSE",
-        "score": 3,
-        "close": 16.2,
-        "change_pct": 2.5316455696202556,
-        "volume": 21818708,
-        "reasons": [
-          "站上MA20(15.68)",
+          "站上MA20(10600.75)",
           "MACD動能轉強",
-          "RSI健康(45.6)"
+          "RSI健康(68.2)",
+          "多方K線:大紅K"
         ],
-        "patterns": []
+        "patterns": [
+          "大紅K"
+        ]
       },
       {
-        "symbol": "0056",
-        "name": "元大高股息",
+        "symbol": "3653",
+        "name": "健策",
         "market": "TWSE",
+        "score": 5,
+        "close": 5505.0,
+        "change_pct": 9.990009990009991,
+        "volume": 2028910,
+        "reasons": [
+          "站上MA20(4776.50)",
+          "MACD動能轉強",
+          "RSI健康(57.3)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "6690",
+        "name": "安碁資訊",
+        "market": "TPEx",
         "score": 4,
-        "close": 48.99,
-        "change_pct": 2.0199916701374403,
-        "volume": 21722454,
+        "close": 347.0,
+        "change_pct": 9.984152139461171,
+        "volume": 6133630,
         "reasons": [
-          "MACD動能轉強",
-          "RSI健康(41.9)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "2885",
-        "name": "元大金",
-        "market": "TWSE",
-        "score": 2,
-        "close": 66.0,
-        "change_pct": 0.30395136778115933,
-        "volume": 21147314,
-        "reasons": [
-          "站上MA20(65.87)",
-          "MACD動能轉強"
-        ],
-        "patterns": []
-      }
-    ],
-    "gainers": [
-      {
-        "symbol": "8466",
-        "name": "美吉吉-KY",
-        "market": "TWSE",
-        "score": 2,
-        "close": 17.6,
-        "change_pct": 10.000000000000009,
-        "volume": 84749,
-        "reasons": [
-          "站上MA20(13.63)",
-          "MACD動能轉強"
-        ],
-        "patterns": [
-          "十字星"
-        ]
-      },
-      {
-        "symbol": "8289",
-        "name": "泰藝",
-        "market": "TPEx",
-        "score": 6,
-        "close": 46.2,
-        "change_pct": 10.000000000000005,
-        "volume": 2082616,
-        "reasons": [
-          "站上MA20(37.80)",
-          "MACD動能轉強",
-          "RSI健康(57.4)",
+          "站上MA20(261.27)",
           "上漲放量",
-          "多方K線:大紅K"
+          "多方K線:大紅K、陽包陰"
         ],
         "patterns": [
-          "大紅K"
+          "大紅K",
+          "陽包陰"
         ]
       },
       {
-        "symbol": "6190",
-        "name": "萬泰科",
-        "market": "TPEx",
-        "score": 5,
-        "close": 79.2,
-        "change_pct": 10.000000000000004,
-        "volume": 20360573,
-        "reasons": [
-          "站上MA20(62.68)",
-          "MACD動能轉強",
-          "RSI健康(59.8)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "1623",
-        "name": "大東電",
-        "market": "TWSE",
-        "score": 5,
-        "close": 165.0,
-        "change_pct": 10.0,
-        "volume": 198187,
-        "reasons": [
-          "站上MA20(144.65)",
-          "MACD動能轉強",
-          "RSI健康(54.7)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "8021",
-        "name": "尖點",
+        "symbol": "1519",
+        "name": "華城",
         "market": "TWSE",
         "score": 6,
-        "close": 324.5,
-        "change_pct": 10.0,
-        "volume": 6401519,
+        "close": 584.0,
+        "change_pct": 9.981167608286253,
+        "volume": 2857674,
         "reasons": [
-          "站上MA20(308.23)",
+          "站上MA20(500.27)",
           "MACD動能轉強",
-          "RSI健康(40.2)",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "3265",
-        "name": "台星科",
-        "market": "TPEx",
-        "score": 5,
-        "close": 143.0,
-        "change_pct": 10.0,
-        "volume": 2392087,
-        "reasons": [
-          "站上MA20(134.57)",
-          "MACD動能轉強",
-          "RSI健康(42.2)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "6223",
-        "name": "旺矽",
-        "market": "TPEx",
-        "score": 3,
-        "close": 5060.0,
-        "change_pct": 10.0,
-        "volume": 1109682,
-        "reasons": [
-          "站上MA20(4188.50)",
-          "MACD動能轉強",
-          "RSI健康(54.0)"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "6683",
-        "name": "雍智科技",
-        "market": "TPEx",
-        "score": 5,
-        "close": 869.0,
-        "change_pct": 10.0,
-        "volume": 582516,
-        "reasons": [
-          "站上MA20(808.40)",
-          "MACD動能轉強",
-          "RSI健康(44.3)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "6811",
-        "name": "宏碁資訊",
-        "market": "TPEx",
-        "score": 6,
-        "close": 258.5,
-        "change_pct": 10.0,
-        "volume": 558919,
-        "reasons": [
-          "站上MA20(228.62)",
-          "MACD動能轉強",
-          "RSI健康(53.6)",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "7805",
-        "name": "威聯通",
-        "market": "TPEx",
-        "score": 6,
-        "close": 374.0,
-        "change_pct": 10.0,
-        "volume": 66828,
-        "reasons": [
-          "站上MA20(359.73)",
-          "MACD動能轉強",
-          "RSI健康(45.3)",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "7740",
-        "name": "熙特爾-創",
-        "market": "TWSE",
-        "score": 3,
-        "close": 69.3,
-        "change_pct": 9.999999999999995,
-        "volume": 205985,
-        "reasons": [
-          "MACD動能轉強",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "4927",
-        "name": "泰鼎-KY",
-        "market": "TWSE",
-        "score": 5,
-        "close": 49.0,
-        "change_pct": 9.98877665544333,
-        "volume": 10399340,
-        "reasons": [
-          "站上MA20(46.53)",
-          "MACD動能轉強",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "6752",
-        "name": "叡揚",
-        "market": "TPEx",
-        "score": 6,
-        "close": 96.9,
-        "change_pct": 9.988649262202038,
-        "volume": 209389,
-        "reasons": [
-          "站上MA20(86.79)",
-          "MACD動能轉強",
-          "RSI健康(54.0)",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "3022",
-        "name": "威強電",
-        "market": "TWSE",
-        "score": 6,
-        "close": 74.9,
-        "change_pct": 9.985315712187953,
-        "volume": 2262292,
-        "reasons": [
-          "站上MA20(69.97)",
-          "MACD動能轉強",
-          "RSI健康(52.5)",
+          "RSI健康(65.3)",
           "上漲放量",
           "多方K線:大紅K"
         ],
@@ -1979,14 +2022,67 @@
         "symbol": "3167",
         "name": "大量",
         "market": "TWSE",
-        "score": 5,
-        "close": 738.0,
-        "change_pct": 9.985096870342772,
-        "volume": 5304523,
+        "score": 4,
+        "close": 573.0,
+        "change_pct": 9.980806142034549,
+        "volume": 5169949,
         "reasons": [
-          "站上MA20(683.85)",
           "MACD動能轉強",
-          "RSI健康(43.9)",
+          "RSI健康(48.4)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "2451",
+        "name": "創見",
+        "market": "TWSE",
+        "score": 5,
+        "close": 264.5,
+        "change_pct": 9.97920997920998,
+        "volume": 2623043,
+        "reasons": [
+          "站上MA20(234.65)",
+          "MACD動能轉強",
+          "RSI健康(60.5)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "4979",
+        "name": "華星光",
+        "market": "TPEx",
+        "score": 4,
+        "close": 264.5,
+        "change_pct": 9.97920997920998,
+        "volume": 5380633,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(49.1)",
+          "多方K線:大紅K、晨星"
+        ],
+        "patterns": [
+          "大紅K",
+          "晨星"
+        ]
+      },
+      {
+        "symbol": "5258",
+        "name": "虹堡",
+        "market": "TWSE",
+        "score": 5,
+        "close": 51.8,
+        "change_pct": 9.9787685774947,
+        "volume": 2801316,
+        "reasons": [
+          "站上MA20(41.99)",
+          "MACD動能轉強",
+          "上漲放量",
           "多方K線:大紅K"
         ],
         "patterns": [
@@ -1997,14 +2093,28 @@
         "symbol": "7765",
         "name": "中華資安",
         "market": "TWSE",
-        "score": 5,
-        "close": 369.0,
-        "change_pct": 9.985096870342772,
-        "volume": 2881597,
+        "score": 1,
+        "close": 507.0,
+        "change_pct": 9.97830802603037,
+        "volume": 15985422,
         "reasons": [
-          "站上MA20(284.12)",
+          "站上MA20(369.15)",
           "MACD動能轉強",
-          "RSI健康(69.2)",
+          "RSI過熱(82.0)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "3189",
+        "name": "景碩",
+        "market": "TWSE",
+        "score": 4,
+        "close": 446.5,
+        "change_pct": 9.975369458128078,
+        "volume": 26373623,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(40.6)",
           "多方K線:大紅K"
         ],
         "patterns": [
@@ -2012,34 +2122,49 @@
         ]
       },
       {
-        "symbol": "6697",
-        "name": "東捷資訊",
-        "market": "TPEx",
-        "score": 4,
-        "close": 66.1,
-        "change_pct": 9.983361064891847,
-        "volume": 2758961,
+        "symbol": "9921",
+        "name": "巨大",
+        "market": "TWSE",
+        "score": 3,
+        "close": 84.9,
+        "change_pct": 9.974093264248708,
+        "volume": 696914,
         "reasons": [
-          "站上MA20(63.00)",
+          "站上MA20(78.07)",
           "MACD動能轉強",
-          "RSI健康(40.4)",
+          "RSI健康(66.7)"
+        ],
+        "patterns": [
+          "十字星"
+        ]
+      },
+      {
+        "symbol": "6614",
+        "name": "資拓宏宇",
+        "market": "TWSE",
+        "score": 3,
+        "close": 81.6,
+        "change_pct": 9.973045822102435,
+        "volume": 33280094,
+        "reasons": [
+          "站上MA20(53.78)",
+          "MACD動能轉強",
           "上漲放量"
         ],
         "patterns": []
       },
       {
-        "symbol": "6156",
-        "name": "松上",
+        "symbol": "8088",
+        "name": "品安",
         "market": "TPEx",
-        "score": 6,
-        "close": 23.15,
-        "change_pct": 9.976247030878868,
-        "volume": 1257961,
+        "score": 5,
+        "close": 38.6,
+        "change_pct": 9.971509971509972,
+        "volume": 1246955,
         "reasons": [
-          "站上MA20(20.21)",
+          "站上MA20(31.81)",
           "MACD動能轉強",
-          "RSI健康(55.2)",
-          "上漲放量",
+          "RSI健康(67.6)",
           "多方K線:大紅K"
         ],
         "patterns": [
@@ -2047,30 +2172,17 @@
         ]
       },
       {
-        "symbol": "7812",
-        "name": "稜研科技*-創",
-        "market": "TWSE",
-        "score": 2,
-        "close": 45.75,
-        "change_pct": 9.975961538461535,
-        "volume": 97379,
-        "reasons": [
-          "MACD動能轉強",
-          "RSI健康(41.8)"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "6910",
-        "name": "德鴻",
+        "symbol": "5340",
+        "name": "建榮",
         "market": "TPEx",
-        "score": 5,
-        "close": 22.6,
-        "change_pct": 9.975669099756693,
-        "volume": 59999,
+        "score": 6,
+        "close": 70.6,
+        "change_pct": 9.968847352024932,
+        "volume": 4381908,
         "reasons": [
-          "站上MA20(22.11)",
+          "站上MA20(70.28)",
           "MACD動能轉強",
+          "RSI健康(53.7)",
           "上漲放量",
           "多方K線:大紅K"
         ],
@@ -2082,399 +2194,141 @@
         "symbol": "3163",
         "name": "波若威",
         "market": "TPEx",
-        "score": 5,
-        "close": 441.0,
-        "change_pct": 9.975062344139651,
-        "volume": 5506963,
-        "reasons": [
-          "站上MA20(409.15)",
-          "MACD動能轉強",
-          "RSI健康(41.5)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "7709",
-        "name": "榮田",
-        "market": "TPEx",
-        "score": 3,
-        "close": 82.7,
-        "change_pct": 9.97340425531915,
-        "volume": 154585,
-        "reasons": [
-          "站上MA20(69.18)",
-          "MACD動能轉強",
-          "RSI健康(56.0)"
-        ],
-        "patterns": [
-          "十字星"
-        ]
-      },
-      {
-        "symbol": "2072",
-        "name": "世紀能源",
-        "market": "TWSE",
-        "score": 3,
-        "close": 80.5,
-        "change_pct": 9.972677595628411,
-        "volume": 1085081,
-        "reasons": [
-          "MACD動能轉強",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "4542",
-        "name": "科嶠",
-        "market": "TPEx",
-        "score": 3,
-        "close": 193.0,
-        "change_pct": 9.971509971509972,
-        "volume": 539809,
-        "reasons": [
-          "MACD動能轉強",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "6148",
-        "name": "驊宏資",
-        "market": "TPEx",
-        "score": 3,
-        "close": 52.4,
-        "change_pct": 9.968520461699896,
-        "volume": 8219877,
-        "reasons": [
-          "站上MA20(50.65)",
-          "MACD動能轉強",
-          "RSI健康(44.1)"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "3419",
-        "name": "譁裕",
-        "market": "TWSE",
-        "score": 6,
-        "close": 9.71,
-        "change_pct": 9.966024915062297,
-        "volume": 242976,
-        "reasons": [
-          "站上MA20(9.30)",
-          "MACD動能轉強",
-          "RSI健康(48.1)",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "2236",
-        "name": "百達-KY",
-        "market": "TWSE",
-        "score": 6,
-        "close": 91.6,
-        "change_pct": 9.963985594237693,
-        "volume": 297428,
-        "reasons": [
-          "站上MA20(86.22)",
-          "MACD動能轉強",
-          "RSI健康(48.9)",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "2492",
-        "name": "華新科",
-        "market": "TWSE",
-        "score": 5,
-        "close": 270.5,
-        "change_pct": 9.959349593495935,
-        "volume": 12321723,
-        "reasons": [
-          "站上MA20(240.22)",
-          "MACD動能轉強",
-          "RSI健康(46.7)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "1815",
-        "name": "富喬",
-        "market": "TPEx",
-        "score": 6,
-        "close": 132.5,
-        "change_pct": 9.95850622406639,
-        "volume": 95351871,
-        "reasons": [
-          "站上MA20(119.62)",
-          "MACD動能轉強",
-          "RSI健康(46.1)",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "3324",
-        "name": "雙鴻",
-        "market": "TPEx",
-        "score": 5,
-        "close": 983.0,
-        "change_pct": 9.955257270693513,
-        "volume": 8182114,
-        "reasons": [
-          "站上MA20(970.85)",
-          "MACD動能轉強",
-          "RSI健康(41.7)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "6874",
-        "name": "倍力",
-        "market": "TPEx",
-        "score": 5,
-        "close": 67.4,
-        "change_pct": 9.951060358890704,
-        "volume": 224799,
-        "reasons": [
-          "站上MA20(64.94)",
-          "MACD動能轉強",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "2328",
-        "name": "廣宇",
-        "market": "TWSE",
-        "score": 6,
-        "close": 43.65,
-        "change_pct": 9.94962216624686,
-        "volume": 4304599,
-        "reasons": [
-          "站上MA20(40.98)",
-          "MACD動能轉強",
-          "RSI健康(44.7)",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "6274",
-        "name": "台燿",
-        "market": "TPEx",
-        "score": 5,
-        "close": 862.0,
-        "change_pct": 9.948979591836734,
-        "volume": 20747276,
-        "reasons": [
-          "站上MA20(829.40)",
-          "MACD動能轉強",
-          "RSI健康(42.7)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "3563",
-        "name": "牧德",
-        "market": "TWSE",
-        "score": 5,
-        "close": 619.0,
-        "change_pct": 9.946714031971581,
-        "volume": 715485,
-        "reasons": [
-          "站上MA20(547.83)",
-          "MACD動能轉強",
-          "RSI健康(49.5)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "3162",
-        "name": "精確",
-        "market": "TPEx",
-        "score": 5,
-        "close": 60.8,
-        "change_pct": 9.945750452079565,
-        "volume": 2640052,
-        "reasons": [
-          "站上MA20(60.23)",
-          "MACD動能轉強",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "6173",
-        "name": "信昌電",
-        "market": "TPEx",
-        "score": 5,
-        "close": 193.5,
-        "change_pct": 9.943181818181818,
-        "volume": 6548585,
-        "reasons": [
-          "站上MA20(173.65)",
-          "MACD動能轉強",
-          "RSI健康(44.4)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "3485",
-        "name": "敘豐",
-        "market": "TPEx",
-        "score": 6,
-        "close": 182.5,
-        "change_pct": 9.939759036144578,
-        "volume": 247546,
-        "reasons": [
-          "站上MA20(164.90)",
-          "MACD動能轉強",
-          "RSI健康(45.6)",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "6451",
-        "name": "訊芯-KY",
-        "market": "TWSE",
-        "score": 5,
-        "close": 254.5,
-        "change_pct": 9.935205183585314,
-        "volume": 1352310,
-        "reasons": [
-          "站上MA20(233.35)",
-          "MACD動能轉強",
-          "RSI健康(43.0)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "3455",
-        "name": "由田",
-        "market": "TPEx",
-        "score": 6,
-        "close": 160.5,
-        "change_pct": 9.931506849315069,
-        "volume": 1468770,
-        "reasons": [
-          "站上MA20(153.57)",
-          "MACD動能轉強",
-          "RSI健康(41.2)",
-          "上漲放量",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "6830",
-        "name": "汎銓",
-        "market": "TWSE",
         "score": 4,
-        "close": 398.5,
-        "change_pct": 9.931034482758621,
-        "volume": 1043964,
+        "close": 353.0,
+        "change_pct": 9.968847352024921,
+        "volume": 2328125,
         "reasons": [
-          "站上MA20(386.40)",
           "MACD動能轉強",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "5227",
-        "name": "立凱-KY",
-        "market": "TPEx",
-        "score": 4,
-        "close": 23.8,
-        "change_pct": 9.930715935334865,
-        "volume": 219794,
-        "reasons": [
-          "站上MA20(23.04)",
-          "MACD動能轉強",
-          "多方K線:大紅K、陽包陰"
+          "RSI健康(49.6)",
+          "多方K線:大紅K、晨星"
         ],
         "patterns": [
           "大紅K",
-          "陽包陰"
+          "晨星"
         ]
       },
       {
-        "symbol": "4577",
-        "name": "達航科技",
+        "symbol": "3105",
+        "name": "穩懋",
         "market": "TPEx",
-        "score": 2,
-        "close": 94.1,
-        "change_pct": 9.929906542056075,
-        "volume": 624072,
+        "score": 5,
+        "close": 585.0,
+        "change_pct": 9.962406015037594,
+        "volume": 22367786,
         "reasons": [
+          "站上MA20(509.02)",
           "MACD動能轉強",
-          "上漲放量"
+          "RSI健康(64.8)",
+          "多方K線:大紅K"
         ],
-        "patterns": []
+        "patterns": [
+          "大紅K"
+        ]
       },
       {
-        "symbol": "6865",
-        "name": "偉康科技",
+        "symbol": "4540",
+        "name": "全球傳動",
+        "market": "TWSE",
+        "score": 6,
+        "close": 57.4,
+        "change_pct": 9.961685823754795,
+        "volume": 3924892,
+        "reasons": [
+          "站上MA20(49.67)",
+          "MACD動能轉強",
+          "RSI健康(69.0)",
+          "上漲放量",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "6741",
+        "name": "91APP*-KY",
         "market": "TPEx",
+        "score": 6,
+        "close": 43.05,
+        "change_pct": 9.961685823754786,
+        "volume": 1072565,
+        "reasons": [
+          "站上MA20(39.65)",
+          "MACD動能轉強",
+          "RSI健康(61.0)",
+          "上漲放量",
+          "多方K線:大紅K、晨星"
+        ],
+        "patterns": [
+          "大紅K",
+          "晨星"
+        ]
+      },
+      {
+        "symbol": "6933",
+        "name": "AMAX-KY",
+        "market": "TWSE",
+        "score": 5,
+        "close": 265.0,
+        "change_pct": 9.95850622406639,
+        "volume": 813272,
+        "reasons": [
+          "站上MA20(254.25)",
+          "MACD動能轉強",
+          "RSI健康(54.5)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "6241",
+        "name": "鑫永洋",
+        "market": "TPEx",
+        "score": 4,
+        "close": 25.4,
+        "change_pct": 9.956709956709961,
+        "volume": 5331814,
+        "reasons": [
+          "站上MA20(16.17)",
+          "MACD動能轉強",
+          "RSI過熱(94.3)",
+          "上漲放量",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "3354",
+        "name": "律勝",
+        "market": "TPEx",
+        "score": 5,
+        "close": 24.85,
+        "change_pct": 9.95575221238938,
+        "volume": 656064,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(42.0)",
+          "上漲放量",
+          "多方K線:大紅K、晨星"
+        ],
+        "patterns": [
+          "大紅K",
+          "晨星"
+        ]
+      },
+      {
+        "symbol": "2368",
+        "name": "金像電",
+        "market": "TWSE",
         "score": 3,
-        "close": 31.0,
-        "change_pct": 9.9290780141844,
-        "volume": 106364,
+        "close": 718.0,
+        "change_pct": 9.95405819295559,
+        "volume": 15355314,
         "reasons": [
           "MACD動能轉強",
           "多方K線:大紅K"
@@ -2484,17 +2338,17 @@
         ]
       },
       {
-        "symbol": "2383",
-        "name": "台光電",
+        "symbol": "1597",
+        "name": "直得",
         "market": "TWSE",
         "score": 5,
-        "close": 4595.0,
-        "change_pct": 9.92822966507177,
-        "volume": 5806933,
+        "close": 116.0,
+        "change_pct": 9.95260663507109,
+        "volume": 1552569,
         "reasons": [
-          "站上MA20(3790.00)",
+          "站上MA20(105.50)",
           "MACD動能轉強",
-          "RSI健康(55.6)",
+          "RSI健康(63.8)",
           "多方K線:大紅K"
         ],
         "patterns": [
@@ -2502,53 +2356,16 @@
         ]
       },
       {
-        "symbol": "3026",
-        "name": "禾伸堂",
+        "symbol": "3022",
+        "name": "威強電",
         "market": "TWSE",
         "score": 5,
-        "close": 459.5,
-        "change_pct": 9.92822966507177,
-        "volume": 5054642,
+        "close": 87.3,
+        "change_pct": 9.94962216624686,
+        "volume": 4226512,
         "reasons": [
-          "站上MA20(422.75)",
+          "站上MA20(73.45)",
           "MACD動能轉強",
-          "RSI健康(43.8)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "4903",
-        "name": "聯光通",
-        "market": "TPEx",
-        "score": 5,
-        "close": 44.3,
-        "change_pct": 9.925558312655088,
-        "volume": 3738167,
-        "reasons": [
-          "站上MA20(42.12)",
-          "MACD動能轉強",
-          "RSI健康(44.7)",
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "6245",
-        "name": "立端",
-        "market": "TPEx",
-        "score": 6,
-        "close": 88.6,
-        "change_pct": 9.925558312655088,
-        "volume": 1553056,
-        "reasons": [
-          "站上MA20(81.06)",
-          "MACD動能轉強",
-          "RSI健康(46.2)",
           "上漲放量",
           "多方K線:大紅K"
         ],
@@ -2557,18 +2374,51 @@
         ]
       },
       {
-        "symbol": "6225",
-        "name": "天瀚",
+        "symbol": "1303",
+        "name": "南亞",
         "market": "TWSE",
-        "score": 6,
-        "close": 98.6,
-        "change_pct": 9.921962095875148,
-        "volume": 374335,
+        "score": 4,
+        "close": 215.5,
+        "change_pct": 9.948979591836734,
+        "volume": 73187386,
         "reasons": [
-          "站上MA20(81.88)",
           "MACD動能轉強",
-          "RSI健康(69.8)",
-          "上漲放量",
+          "RSI健康(43.7)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "2049",
+        "name": "上銀",
+        "market": "TWSE",
+        "score": 5,
+        "close": 320.5,
+        "change_pct": 9.948542024013722,
+        "volume": 6322254,
+        "reasons": [
+          "站上MA20(290.55)",
+          "MACD動能轉強",
+          "RSI健康(63.2)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "1802",
+        "name": "台玻",
+        "market": "TWSE",
+        "score": 4,
+        "close": 58.6,
+        "change_pct": 9.943714821763598,
+        "volume": 56749559,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(52.2)",
           "多方K線:大紅K"
         ],
         "patterns": [
@@ -2580,13 +2430,13 @@
         "name": "亞泰金屬",
         "market": "TPEx",
         "score": 5,
-        "close": 327.0,
-        "change_pct": 9.915966386554622,
-        "volume": 842083,
+        "close": 276.5,
+        "change_pct": 9.940357852882704,
+        "volume": 562915,
         "reasons": [
-          "站上MA20(303.50)",
+          "站上MA20(275.93)",
           "MACD動能轉強",
-          "RSI健康(43.3)",
+          "RSI健康(54.1)",
           "多方K線:大紅K"
         ],
         "patterns": [
@@ -2594,17 +2444,142 @@
         ]
       },
       {
-        "symbol": "6690",
-        "name": "安碁資訊",
+        "symbol": "3322",
+        "name": "建舜電",
+        "market": "TPEx",
+        "score": 6,
+        "close": 7.3,
+        "change_pct": 9.939759036144581,
+        "volume": 339332,
+        "reasons": [
+          "站上MA20(6.98)",
+          "MACD動能轉強",
+          "RSI健康(56.9)",
+          "上漲放量",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "4526",
+        "name": "東台",
+        "market": "TWSE",
+        "score": 5,
+        "close": 36.5,
+        "change_pct": 9.939759036144569,
+        "volume": 7287806,
+        "reasons": [
+          "站上MA20(36.41)",
+          "MACD動能轉強",
+          "RSI健康(57.4)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "3051",
+        "name": "力特",
+        "market": "TWSE",
+        "score": 3,
+        "close": 27.1,
+        "change_pct": 9.939148073022308,
+        "volume": 4641956,
+        "reasons": [
+          "站上MA20(20.29)",
+          "MACD動能轉強",
+          "RSI過熱(86.5)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "3324",
+        "name": "雙鴻",
         "market": "TPEx",
         "score": 5,
-        "close": 255.0,
-        "change_pct": 9.913793103448276,
-        "volume": 1790012,
+        "close": 863.0,
+        "change_pct": 9.936305732484078,
+        "volume": 4597001,
         "reasons": [
-          "站上MA20(202.25)",
+          "站上MA20(851.00)",
           "MACD動能轉強",
-          "RSI健康(62.4)",
+          "RSI健康(54.8)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "3406",
+        "name": "玉晶光",
+        "market": "TWSE",
+        "score": 4,
+        "close": 686.0,
+        "change_pct": 9.935897435897436,
+        "volume": 2024652,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(47.9)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "6609",
+        "name": "瀧澤科",
+        "market": "TPEx",
+        "score": 4,
+        "close": 40.95,
+        "change_pct": 9.932885906040276,
+        "volume": 698615,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(55.6)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "7610",
+        "name": "聯友金屬-創",
+        "market": "TWSE",
+        "score": 5,
+        "close": 786.0,
+        "change_pct": 9.93006993006993,
+        "volume": 1118761,
+        "reasons": [
+          "站上MA20(786.00)",
+          "MACD動能轉強",
+          "RSI健康(50.8)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "4561",
+        "name": "健椿",
+        "market": "TPEx",
+        "score": 5,
+        "close": 44.85,
+        "change_pct": 9.926470588235286,
+        "volume": 922818,
+        "reasons": [
+          "站上MA20(40.63)",
+          "MACD動能轉強",
+          "RSI健康(60.7)",
           "多方K線:大紅K"
         ],
         "patterns": [
@@ -2614,16 +2589,119 @@
     ],
     "losers": [
       {
-        "symbol": "7584",
-        "name": "樂意",
-        "market": "TPEx",
+        "symbol": "3018",
+        "name": "隆銘綠能",
+        "market": "TWSE",
         "score": 0,
-        "close": 43.75,
-        "change_pct": -9.979423868312761,
-        "volume": 626551,
+        "close": 6.79,
+        "change_pct": -9.466666666666667,
+        "volume": 45963,
+        "reasons": [],
+        "patterns": [
+          "十字星"
+        ]
+      },
+      {
+        "symbol": "3529",
+        "name": "力旺",
+        "market": "TPEx",
+        "score": -1,
+        "close": 3210.0,
+        "change_pct": -8.806818181818182,
+        "volume": 926801,
         "reasons": [
-          "站上MA20(39.80)",
-          "RSI健康(57.6)",
+          "站上MA20(2570.00)",
+          "空方K線:大綠K"
+        ],
+        "patterns": [
+          "大綠K"
+        ]
+      },
+      {
+        "symbol": "5301",
+        "name": "寶得利",
+        "market": "TPEx",
+        "score": 2,
+        "close": 5.95,
+        "change_pct": -8.46153846153846,
+        "volume": 54753,
+        "reasons": [
+          "RSI健康(53.7)",
+          "上漲放量"
+        ],
+        "patterns": [
+          "十字星"
+        ]
+      },
+      {
+        "symbol": "5906",
+        "name": "台南-KY",
+        "market": "TWSE",
+        "score": 1,
+        "close": 33.7,
+        "change_pct": -7.797537619699045,
+        "volume": 5000,
+        "reasons": [
+          "RSI健康(52.2)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "3226",
+        "name": "龍鋒",
+        "market": "TPEx",
+        "score": -1,
+        "close": 45.7,
+        "change_pct": -6.639427987742594,
+        "volume": 17004,
+        "reasons": [
+          "RSI健康(45.2)",
+          "空方K線:黃昏星"
+        ],
+        "patterns": [
+          "黃昏星"
+        ]
+      },
+      {
+        "symbol": "8067",
+        "name": "志旭",
+        "market": "TPEx",
+        "score": 1,
+        "close": 11.35,
+        "change_pct": -5.809128630705389,
+        "volume": 21891,
+        "reasons": [
+          "RSI健康(44.1)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "4584",
+        "name": "君帆",
+        "market": "TPEx",
+        "score": 4,
+        "close": 35.0,
+        "change_pct": -5.405405405405405,
+        "volume": 14234,
+        "reasons": [
+          "站上MA20(34.83)",
+          "RSI健康(57.8)",
+          "多方K線:大紅K"
+        ],
+        "patterns": [
+          "大紅K"
+        ]
+      },
+      {
+        "symbol": "3191",
+        "name": "雲嘉南",
+        "market": "TPEx",
+        "score": -1,
+        "close": 14.8,
+        "change_pct": -4.823151125401929,
+        "volume": 5027,
+        "reasons": [
+          "RSI健康(54.9)",
           "空方K線:大綠K、陰包陽"
         ],
         "patterns": [
@@ -2632,14 +2710,15 @@
         ]
       },
       {
-        "symbol": "3672",
-        "name": "康聯訊",
-        "market": "TPEx",
-        "score": -2,
-        "close": 7.48,
-        "change_pct": -9.879518072289159,
-        "volume": 397339,
+        "symbol": "8466",
+        "name": "美吉吉-KY",
+        "market": "TWSE",
+        "score": -1,
+        "close": 17.8,
+        "change_pct": -4.3010752688172085,
+        "volume": 85773,
         "reasons": [
+          "站上MA20(16.44)",
           "空方K線:大綠K"
         ],
         "patterns": [
@@ -2647,55 +2726,29 @@
         ]
       },
       {
-        "symbol": "6908",
-        "name": "宏碁遊戲-創",
+        "symbol": "8482",
+        "name": "商億-KY",
         "market": "TWSE",
         "score": 2,
-        "close": 30.15,
-        "change_pct": -9.86547085201793,
-        "volume": 429403,
+        "close": 44.05,
+        "change_pct": -4.239130434782615,
+        "volume": 11055,
         "reasons": [
-          "站上MA20(23.62)",
-          "RSI健康(66.5)"
+          "RSI健康(41.6)",
+          "上漲放量"
         ],
-        "patterns": []
-      },
-      {
-        "symbol": "6236",
-        "name": "中湛",
-        "market": "TPEx",
-        "score": 0,
-        "close": 12.55,
-        "change_pct": -9.712230215827335,
-        "volume": 46000,
-        "reasons": [],
         "patterns": [
           "十字星"
         ]
       },
       {
-        "symbol": "8291",
-        "name": "尚茂",
-        "market": "TPEx",
-        "score": 3,
-        "close": 42.2,
-        "change_pct": -7.960741548527804,
-        "volume": 62356,
-        "reasons": [
-          "站上MA20(31.23)",
-          "RSI健康(62.8)",
-          "上漲放量"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "8921",
-        "name": "沈氏",
-        "market": "TPEx",
+        "symbol": "5907",
+        "name": "大洋-KY",
+        "market": "TWSE",
         "score": -2,
-        "close": 14.4,
-        "change_pct": -7.395498392282961,
-        "volume": 19001,
+        "close": 3.42,
+        "change_pct": -3.9325842696629247,
+        "volume": 547491,
         "reasons": [
           "空方K線:大綠K"
         ],
@@ -2707,23 +2760,10 @@
         "symbol": "3664",
         "name": "安瑞-KY",
         "market": "TPEx",
-        "score": 0,
-        "close": 6.45,
-        "change_pct": -5.839416058394165,
-        "volume": 61140,
-        "reasons": [],
-        "patterns": [
-          "十字星"
-        ]
-      },
-      {
-        "symbol": "3067",
-        "name": "全域",
-        "market": "TPEx",
         "score": -2,
-        "close": 15.95,
-        "change_pct": -5.621301775147925,
-        "volume": 2000,
+        "close": 5.82,
+        "change_pct": -3.80165289256199,
+        "volume": 44689,
         "reasons": [
           "空方K線:大綠K"
         ],
@@ -2732,237 +2772,87 @@
         ]
       },
       {
-        "symbol": "2424",
-        "name": "隴華",
-        "market": "TWSE",
-        "score": 0,
-        "close": 11.0,
-        "change_pct": -5.579399141630905,
-        "volume": 24000,
-        "reasons": [
-          "站上MA20(10.95)",
-          "RSI健康(48.6)",
-          "空方K線:大綠K"
-        ],
-        "patterns": [
-          "大綠K"
-        ]
-      },
-      {
-        "symbol": "6624",
-        "name": "萬年清",
+        "symbol": "5348",
+        "name": "正能量智能",
         "market": "TPEx",
         "score": -1,
-        "close": 34.5,
-        "change_pct": -5.089408528198078,
-        "volume": 14101,
+        "close": 15.8,
+        "change_pct": -3.658536585365862,
+        "volume": 3264,
         "reasons": [
-          "RSI健康(44.0)",
+          "RSI健康(47.1)",
           "空方K線:大綠K"
         ],
         "patterns": [
           "大綠K"
         ]
+      },
+      {
+        "symbol": "2474",
+        "name": "可成",
+        "market": "TWSE",
+        "score": 0,
+        "close": 200.0,
+        "change_pct": -3.614457831325301,
+        "volume": 1927652,
+        "reasons": [
+          "站上MA20(199.57)",
+          "RSI健康(50.8)",
+          "空方K線:大綠K"
+        ],
+        "patterns": [
+          "大綠K"
+        ]
+      },
+      {
+        "symbol": "4972",
+        "name": "湯石照明",
+        "market": "TPEx",
+        "score": -2,
+        "close": 10.7,
+        "change_pct": -3.603603603603607,
+        "volume": 61932,
+        "reasons": [
+          "空方K線:大綠K"
+        ],
+        "patterns": [
+          "大綠K"
+        ]
+      },
+      {
+        "symbol": "8059",
+        "name": "凱碩",
+        "market": "TPEx",
+        "score": 1,
+        "close": 9.12,
+        "change_pct": -3.492063492063493,
+        "volume": 37756,
+        "reasons": [
+          "RSI健康(51.3)"
+        ],
+        "patterns": []
       },
       {
         "symbol": "7814",
         "name": "海昌生技",
         "market": "TPEx",
-        "score": -1,
-        "close": 25.4,
-        "change_pct": -4.868913857677906,
-        "volume": 3000,
-        "reasons": [
-          "RSI健康(44.5)",
-          "空方K線:大綠K"
-        ],
-        "patterns": [
-          "大綠K"
-        ]
-      },
-      {
-        "symbol": "3073",
-        "name": "天方能源",
-        "market": "TPEx",
-        "score": 0,
-        "close": 15.65,
-        "change_pct": -4.5731707317073065,
-        "volume": 183446,
-        "reasons": [],
-        "patterns": []
-      },
-      {
-        "symbol": "7715",
-        "name": "裕山",
-        "market": "TPEx",
-        "score": 3,
-        "close": 22.1,
-        "change_pct": -4.329004329004329,
-        "volume": 78845,
-        "reasons": [
-          "站上MA20(21.42)",
-          "MACD動能轉強",
-          "RSI健康(51.8)"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "4609",
-        "name": "唐鋒",
-        "market": "TPEx",
-        "score": -2,
-        "close": 3.87,
-        "change_pct": -4.207920792079206,
-        "volume": 3000,
-        "reasons": [
-          "空方K線:大綠K"
-        ],
-        "patterns": [
-          "大綠K"
-        ]
-      },
-      {
-        "symbol": "1590",
-        "name": "亞德客-KY",
-        "market": "TWSE",
-        "score": -2,
-        "close": 970.0,
-        "change_pct": -3.9603960396039604,
-        "volume": 1443968,
-        "reasons": [
-          "空方K線:大綠K"
-        ],
-        "patterns": [
-          "大綠K"
-        ]
-      },
-      {
-        "symbol": "6240",
-        "name": "松崗",
-        "market": "TPEx",
-        "score": 0,
-        "close": 31.4,
-        "change_pct": -3.828483920367535,
-        "volume": 178397,
-        "reasons": [
-          "站上MA20(30.09)",
-          "RSI健康(55.1)",
-          "空方K線:黃昏星"
-        ],
-        "patterns": [
-          "黃昏星"
-        ]
-      },
-      {
-        "symbol": "6829",
-        "name": "千附精密",
-        "market": "TPEx",
-        "score": 3,
-        "close": 161.5,
-        "change_pct": -3.582089552238806,
-        "volume": 594350,
-        "reasons": [
-          "站上MA20(159.47)",
-          "MACD動能轉強",
-          "RSI健康(41.0)"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "8437",
-        "name": "大地-KY",
-        "market": "TPEx",
         "score": 1,
-        "close": 10.8,
-        "change_pct": -3.571428571428574,
-        "volume": 25284,
+        "close": 25.0,
+        "change_pct": -3.4749034749034693,
+        "volume": 64003,
         "reasons": [
-          "MACD動能轉強"
+          "RSI健康(41.7)"
         ],
         "patterns": []
       },
       {
-        "symbol": "9110",
-        "name": "越南控-DR",
-        "market": "TWSE",
-        "score": 2,
-        "close": 2.18,
-        "change_pct": -3.5398230088495604,
-        "volume": 55000,
-        "reasons": [
-          "多方K線:大紅K"
-        ],
-        "patterns": [
-          "大紅K"
-        ]
-      },
-      {
-        "symbol": "6171",
-        "name": "大城地產",
-        "market": "TPEx",
-        "score": -1,
-        "close": 22.65,
-        "change_pct": -3.2051282051282057,
-        "volume": 23512,
-        "reasons": [
-          "RSI健康(44.6)",
-          "空方K線:大綠K"
-        ],
-        "patterns": [
-          "大綠K"
-        ]
-      },
-      {
-        "symbol": "6282",
-        "name": "康舒",
-        "market": "TWSE",
-        "score": 4,
-        "close": 36.9,
-        "change_pct": -3.149606299212606,
-        "volume": 36540543,
-        "reasons": [
-          "站上MA20(32.12)",
-          "MACD動能轉強",
-          "RSI健康(54.7)",
-          "上漲放量"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "6904",
-        "name": "伯鑫",
-        "market": "TPEx",
-        "score": -1,
-        "close": 123.0,
-        "change_pct": -3.149606299212598,
-        "volume": 5360,
-        "reasons": [
-          "RSI健康(50.0)",
-          "空方K線:大綠K"
-        ],
-        "patterns": [
-          "大綠K"
-        ]
-      },
-      {
-        "symbol": "7869",
-        "name": "宏于電機",
-        "market": "TPEx",
-        "score": 0,
-        "close": 171.0,
-        "change_pct": -3.1161473087818696,
-        "volume": 151168,
-        "reasons": [],
-        "patterns": []
-      },
-      {
-        "symbol": "6203",
-        "name": "海韻電",
+        "symbol": "7839",
+        "name": "達人網",
         "market": "TPEx",
         "score": -2,
-        "close": 42.1,
-        "change_pct": -3.1070195627157684,
-        "volume": 280384,
+        "close": 38.15,
+        "change_pct": -3.4177215189873453,
+        "volume": 8156,
         "reasons": [
           "空方K線:大綠K"
         ],
@@ -2971,67 +2861,46 @@
         ]
       },
       {
-        "symbol": "7786",
-        "name": "東方風能",
-        "market": "TWSE",
-        "score": 0,
-        "close": 93.9,
-        "change_pct": -3.095975232198142,
-        "volume": 452605,
-        "reasons": [],
-        "patterns": []
-      },
-      {
-        "symbol": "8087",
-        "name": "麗升能源",
+        "symbol": "6649",
+        "name": "台生材",
         "market": "TPEx",
-        "score": 0,
-        "close": 15.8,
-        "change_pct": -3.067484662576687,
-        "volume": 112449,
-        "reasons": [],
-        "patterns": []
-      },
-      {
-        "symbol": "6228",
-        "name": "全譜",
-        "market": "TPEx",
-        "score": 3,
-        "close": 17.65,
-        "change_pct": -3.0219780219780263,
-        "volume": 3334,
+        "score": 2,
+        "close": 31.25,
+        "change_pct": -3.2507739938080413,
+        "volume": 8288,
         "reasons": [
-          "RSI健康(48.5)",
-          "多方K線:大紅K"
+          "站上MA20(31.18)",
+          "RSI健康(61.9)"
         ],
-        "patterns": [
-          "大紅K"
-        ]
+        "patterns": []
       },
       {
         "symbol": "2740",
         "name": "華軒",
         "market": "TPEx",
-        "score": 2,
-        "close": 29.05,
-        "change_pct": -3.005008347245404,
-        "volume": 18071,
+        "score": 5,
+        "close": 28.85,
+        "change_pct": -3.187919463087246,
+        "volume": 17148,
         "reasons": [
-          "站上MA20(27.47)",
-          "RSI健康(54.1)"
+          "站上MA20(28.37)",
+          "RSI健康(51.6)",
+          "上漲放量",
+          "多方K線:大紅K"
         ],
-        "patterns": []
+        "patterns": [
+          "大紅K"
+        ]
       },
       {
-        "symbol": "6597",
-        "name": "立誠",
+        "symbol": "5276",
+        "name": "達輝-KY",
         "market": "TPEx",
-        "score": -1,
-        "close": 58.2,
-        "change_pct": -2.9999999999999956,
-        "volume": 13057,
+        "score": -2,
+        "close": 15.5,
+        "change_pct": -3.125,
+        "volume": 22000,
         "reasons": [
-          "RSI健康(40.1)",
           "空方K線:大綠K"
         ],
         "patterns": [
@@ -3039,78 +2908,166 @@
         ]
       },
       {
-        "symbol": "6550",
-        "name": "北極星藥業-KY",
-        "market": "TWSE",
-        "score": 3,
-        "close": 12.95,
-        "change_pct": -2.996254681647943,
-        "volume": 1624039,
+        "symbol": "4160",
+        "name": "訊聯基因",
+        "market": "TPEx",
+        "score": -2,
+        "close": 30.2,
+        "change_pct": -3.049759229534508,
+        "volume": 16974,
         "reasons": [
-          "站上MA20(12.42)",
-          "MACD動能轉強",
-          "RSI健康(44.8)"
+          "空方K線:大綠K"
+        ],
+        "patterns": [
+          "大綠K"
+        ]
+      },
+      {
+        "symbol": "6228",
+        "name": "全譜",
+        "market": "TPEx",
+        "score": 4,
+        "close": 17.95,
+        "change_pct": -2.972972972972977,
+        "volume": 25096,
+        "reasons": [
+          "RSI健康(43.9)",
+          "上漲放量",
+          "多方K線:錘子線"
+        ],
+        "patterns": [
+          "十字星",
+          "錘子線"
+        ]
+      },
+      {
+        "symbol": "8932",
+        "name": "智通*",
+        "market": "TPEx",
+        "score": 0,
+        "close": 32.7,
+        "change_pct": -2.9673590504451037,
+        "volume": 30193895,
+        "reasons": [],
+        "patterns": []
+      },
+      {
+        "symbol": "6578",
+        "name": "達邦蛋白",
+        "market": "TPEx",
+        "score": 1,
+        "close": 15.15,
+        "change_pct": -2.88461538461538,
+        "volume": 111262,
+        "reasons": [
+          "RSI健康(43.1)"
         ],
         "patterns": []
       },
       {
-        "symbol": "4102",
-        "name": "永日",
+        "symbol": "7717",
+        "name": "萊德光電-KY",
         "market": "TPEx",
-        "score": -1,
-        "close": 16.55,
-        "change_pct": -2.9325513196480935,
-        "volume": 29579,
+        "score": 1,
+        "close": 780.0,
+        "change_pct": -2.86425902864259,
+        "volume": 7100810,
         "reasons": [
-          "RSI健康(40.0)",
-          "空方K線:大綠K、陰包陽"
+          "站上MA20(636.75)"
         ],
-        "patterns": [
-          "大綠K",
-          "陰包陽"
-        ]
+        "patterns": []
       },
       {
-        "symbol": "5603",
-        "name": "陸海",
-        "market": "TPEx",
+        "symbol": "2851",
+        "name": "中再保",
+        "market": "TWSE",
         "score": 0,
-        "close": 13.5,
-        "change_pct": -2.8776978417266212,
-        "volume": 94492,
+        "close": 42.75,
+        "change_pct": -2.840909090909091,
+        "volume": 11820898,
         "reasons": [
-          "站上MA20(13.30)",
-          "RSI健康(47.2)",
-          "空方K線:大綠K、陰包陽"
+          "站上MA20(42.14)",
+          "RSI健康(59.1)",
+          "空方K線:大綠K"
         ],
         "patterns": [
-          "大綠K",
-          "陰包陽"
+          "大綠K"
         ]
       },
       {
-        "symbol": "4426",
-        "name": "利勤",
+        "symbol": "8024",
+        "name": "佑華",
+        "market": "TPEx",
+        "score": 2,
+        "close": 9.7,
+        "change_pct": -2.8056112224448837,
+        "volume": 55047,
+        "reasons": [
+          "站上MA20(9.63)",
+          "RSI健康(59.7)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "2923",
+        "name": "鼎固-KY",
         "market": "TWSE",
         "score": 1,
-        "close": 7.24,
-        "change_pct": -2.8187919463087243,
-        "volume": 451217,
+        "close": 26.4,
+        "change_pct": -2.7624309392265194,
+        "volume": 130513,
         "reasons": [
-          "MACD動能轉強"
+          "RSI健康(41.9)"
         ],
         "patterns": []
       },
       {
-        "symbol": "2379",
-        "name": "瑞昱",
+        "symbol": "4530",
+        "name": "天意能創",
+        "market": "TPEx",
+        "score": 0,
+        "close": 20.2,
+        "change_pct": -2.6506024096385574,
+        "volume": 14734,
+        "reasons": [],
+        "patterns": []
+      },
+      {
+        "symbol": "2015",
+        "name": "豐興",
+        "market": "TWSE",
+        "score": 0,
+        "close": 58.8,
+        "change_pct": -2.6490066225165587,
+        "volume": 2351312,
+        "reasons": [],
+        "patterns": []
+      },
+      {
+        "symbol": "1454",
+        "name": "台富",
+        "market": "TWSE",
+        "score": -2,
+        "close": 11.65,
+        "change_pct": -2.5104602510460308,
+        "volume": 37538,
+        "reasons": [
+          "空方K線:大綠K"
+        ],
+        "patterns": [
+          "大綠K"
+        ]
+      },
+      {
+        "symbol": "1443",
+        "name": "立益物流",
         "market": "TWSE",
         "score": -1,
-        "close": 709.0,
-        "change_pct": -2.7434842249657065,
-        "volume": 3586925,
+        "close": 22.0,
+        "change_pct": -2.4390243902439055,
+        "volume": 4555,
         "reasons": [
-          "RSI健康(40.7)",
+          "RSI健康(46.8)",
           "空方K線:大綠K"
         ],
         "patterns": [
@@ -3118,16 +3075,14 @@
         ]
       },
       {
-        "symbol": "8432",
-        "name": "東生華",
-        "market": "TPEx",
-        "score": 0,
-        "close": 64.3,
-        "change_pct": -2.57575757575758,
-        "volume": 212996,
+        "symbol": "6958",
+        "name": "日盛台駿",
+        "market": "TWSE",
+        "score": -2,
+        "close": 14.15,
+        "change_pct": -2.4137931034482736,
+        "volume": 45505,
         "reasons": [
-          "站上MA20(61.99)",
-          "RSI健康(60.9)",
           "空方K線:大綠K"
         ],
         "patterns": [
@@ -3135,46 +3090,44 @@
         ]
       },
       {
-        "symbol": "3115",
-        "name": "富榮綱",
-        "market": "TPEx",
-        "score": -1,
-        "close": 7.07,
-        "change_pct": -2.4827586206896513,
-        "volume": 3103,
+        "symbol": "8033",
+        "name": "雷虎",
+        "market": "TWSE",
+        "score": 2,
+        "close": 121.5,
+        "change_pct": -2.4096385542168677,
+        "volume": 6983045,
         "reasons": [
-          "RSI健康(48.0)",
-          "空方K線:大綠K"
+          "站上MA20(115.17)",
+          "RSI健康(53.8)"
         ],
         "patterns": [
-          "大綠K"
+          "十字星"
         ]
       },
       {
-        "symbol": "6661",
-        "name": "威健生技",
-        "market": "TPEx",
-        "score": 0,
-        "close": 14.1,
-        "change_pct": -2.4221453287197208,
-        "volume": 29451,
+        "symbol": "1213",
+        "name": "大飲",
+        "market": "TWSE",
+        "score": 1,
+        "close": 6.51,
+        "change_pct": -2.398800599700152,
+        "volume": 1135,
         "reasons": [
-          "MACD動能轉強",
-          "RSI健康(40.2)",
-          "空方K線:陰包陽"
+          "RSI健康(46.0)"
         ],
         "patterns": [
-          "陰包陽"
+          "十字星"
         ]
       },
       {
-        "symbol": "6986",
-        "name": "和迅",
+        "symbol": "4529",
+        "name": "淳紳",
         "market": "TPEx",
         "score": 2,
-        "close": 33.9,
-        "change_pct": -2.3054755043227586,
-        "volume": 50225,
+        "close": 2.45,
+        "change_pct": -2.390438247011954,
+        "volume": 20100,
         "reasons": [
           "多方K線:錘子線"
         ],
@@ -3184,54 +3137,41 @@
         ]
       },
       {
-        "symbol": "8917",
-        "name": "欣泰",
+        "symbol": "6856",
+        "name": "鑫傳",
         "market": "TPEx",
         "score": 1,
-        "close": 51.6,
-        "change_pct": -2.272727272727278,
-        "volume": 6000,
+        "close": 41.0,
+        "change_pct": -2.380952380952381,
+        "volume": 1001,
         "reasons": [
-          "RSI健康(53.8)"
+          "RSI健康(52.5)"
         ],
-        "patterns": []
+        "patterns": [
+          "十字星"
+        ]
       },
       {
-        "symbol": "2064",
-        "name": "晉椿",
-        "market": "TPEx",
+        "symbol": "2528",
+        "name": "皇普",
+        "market": "TWSE",
         "score": 1,
-        "close": 10.9,
-        "change_pct": -2.242152466367713,
-        "volume": 337000,
+        "close": 16.55,
+        "change_pct": -2.3598820058996965,
+        "volume": 221734,
         "reasons": [
-          "RSI健康(47.1)"
+          "RSI健康(45.6)"
         ],
         "patterns": []
       },
       {
-        "symbol": "8155",
-        "name": "博智",
-        "market": "TPEx",
-        "score": 3,
-        "close": 241.0,
-        "change_pct": -2.231237322515213,
-        "volume": 1390282,
-        "reasons": [
-          "站上MA20(229.80)",
-          "MACD動能轉強",
-          "RSI健康(41.1)"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "6825",
-        "name": "和暢科技",
-        "market": "TPEx",
+        "symbol": "2901",
+        "name": "欣欣",
+        "market": "TWSE",
         "score": -2,
-        "close": 17.6,
-        "change_pct": -2.2222222222222143,
-        "volume": 13107,
+        "close": 23.1,
+        "change_pct": -2.32558139534884,
+        "volume": 93765,
         "reasons": [
           "空方K線:大綠K"
         ],
@@ -3240,111 +3180,164 @@
         ]
       },
       {
-        "symbol": "6708",
-        "name": "天擎",
-        "market": "TPEx",
-        "score": 0,
-        "close": 66.9,
-        "change_pct": -2.1929824561403506,
-        "volume": 773217,
-        "reasons": [],
-        "patterns": []
-      },
-      {
-        "symbol": "3252",
-        "name": "海灣",
+        "symbol": "4568",
+        "name": "科際精密",
         "market": "TPEx",
         "score": 1,
-        "close": 14.1,
-        "change_pct": -2.083333333333338,
-        "volume": 3070,
+        "close": 46.2,
+        "change_pct": -2.32558139534884,
+        "volume": 25335,
         "reasons": [
-          "MACD動能轉強"
+          "站上MA20(45.38)",
+          "MACD動能轉強",
+          "RSI健康(47.7)",
+          "空方K線:大綠K"
         ],
         "patterns": [
-          "十字星"
+          "大綠K"
         ]
       },
       {
-        "symbol": "3512",
-        "name": "皇龍",
+        "symbol": "8477",
+        "name": "創業家",
         "market": "TPEx",
         "score": 0,
-        "close": 16.6,
-        "change_pct": -2.0648967551622497,
-        "volume": 39169,
-        "reasons": [],
-        "patterns": []
-      },
-      {
-        "symbol": "3593",
-        "name": "力銘",
-        "market": "TWSE",
-        "score": 1,
-        "close": 4.78,
-        "change_pct": -2.049180327868845,
-        "volume": 52714,
+        "close": 12.75,
+        "change_pct": -2.298850574712649,
+        "volume": 10117,
         "reasons": [
-          "MACD動能轉強"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "2886",
-        "name": "兆豐金",
-        "market": "TWSE",
-        "score": 1,
-        "close": 48.0,
-        "change_pct": -2.0408163265306123,
-        "volume": 53413866,
-        "reasons": [
-          "MACD動能轉強"
-        ],
-        "patterns": []
-      },
-      {
-        "symbol": "4950",
-        "name": "金耘國際",
-        "market": "TPEx",
-        "score": -2,
-        "close": 14.9,
-        "change_pct": -1.9736842105263201,
-        "volume": 35039,
-        "reasons": [
-          "空方K線:黃昏星"
+          "站上MA20(12.19)",
+          "RSI健康(58.0)",
+          "空方K線:大綠K"
         ],
         "patterns": [
+          "大綠K"
+        ]
+      },
+      {
+        "symbol": "8921",
+        "name": "沈氏",
+        "market": "TPEx",
+        "score": -1,
+        "close": 12.85,
+        "change_pct": -2.281368821292781,
+        "volume": 3052,
+        "reasons": [
+          "MACD動能轉強",
+          "空方K線:大綠K、黃昏星"
+        ],
+        "patterns": [
+          "大綠K",
           "黃昏星"
         ]
       },
       {
-        "symbol": "2067",
-        "name": "嘉鋼",
+        "symbol": "2640",
+        "name": "大車隊",
         "market": "TPEx",
-        "score": 1,
-        "close": 2.99,
-        "change_pct": -1.9672131147540999,
-        "volume": 8057,
+        "score": -2,
+        "close": 134.5,
+        "change_pct": -2.181818181818182,
+        "volume": 74339,
         "reasons": [
-          "MACD動能轉強"
+          "空方K線:大綠K"
+        ],
+        "patterns": [
+          "大綠K"
+        ]
+      },
+      {
+        "symbol": "4946",
+        "name": "辣椒",
+        "market": "TPEx",
+        "score": 0,
+        "close": 76.7,
+        "change_pct": -2.168367346938779,
+        "volume": 2226,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(43.1)",
+          "空方K線:大綠K"
+        ],
+        "patterns": [
+          "大綠K"
+        ]
+      },
+      {
+        "symbol": "6722",
+        "name": "輝創",
+        "market": "TWSE",
+        "score": -2,
+        "close": 27.2,
+        "change_pct": -2.158273381294969,
+        "volume": 16150,
+        "reasons": [
+          "空方K線:大綠K"
+        ],
+        "patterns": [
+          "大綠K"
+        ]
+      },
+      {
+        "symbol": "6542",
+        "name": "隆中",
+        "market": "TPEx",
+        "score": -2,
+        "close": 25.0,
+        "change_pct": -2.1526418786692787,
+        "volume": 10000,
+        "reasons": [
+          "空方K線:大綠K"
+        ],
+        "patterns": [
+          "大綠K"
+        ]
+      },
+      {
+        "symbol": "8354",
+        "name": "冠好",
+        "market": "TPEx",
+        "score": 2,
+        "close": 13.7,
+        "change_pct": -2.142857142857148,
+        "volume": 36511,
+        "reasons": [
+          "MACD動能轉強",
+          "RSI健康(43.6)"
+        ],
+        "patterns": []
+      },
+      {
+        "symbol": "6908",
+        "name": "宏碁遊戲-創",
+        "market": "TWSE",
+        "score": 1,
+        "close": 25.3,
+        "change_pct": -2.1276595744680877,
+        "volume": 74959,
+        "reasons": [
+          "RSI健康(50.2)"
         ],
         "patterns": [
           "十字星"
         ]
       },
       {
-        "symbol": "2891",
-        "name": "中信金",
+        "symbol": "6753",
+        "name": "龍德造船",
         "market": "TWSE",
-        "score": 0,
-        "close": 65.2,
-        "change_pct": -1.9548872180451087,
-        "volume": 93680813,
-        "reasons": [],
+        "score": 2,
+        "close": 115.5,
+        "change_pct": -2.11864406779661,
+        "volume": 683936,
+        "reasons": [
+          "站上MA20(106.54)",
+          "RSI健康(61.2)"
+        ],
         "patterns": []
       }
     ]
   },
-  "report": "台股隔日觀察名單 2026-12-03\n資料來源：TWSE / TPEx 公開資料；僅供研究，不是投資建議。\n\n01. 1815 富喬 [TPEx] 分數 6 收 132.5 漲跌幅 9.96% 量 95,351,871\n    站上MA20(119.62)；MACD動能轉強；RSI健康(46.1)；上漲放量；多方K線:大紅K\n02. 3105 穩懋 [TPEx] 分數 6 收 612 漲跌幅 8.51% 量 54,484,030\n    站上MA20(478.12)；MACD動能轉強；RSI健康(54.3)；上漲放量；多方K線:大紅K\n03. 2353 宏碁 [TWSE] 分數 6 收 29.05 漲跌幅 4.68% 量 17,227,125\n    站上MA20(28.66)；MACD動能轉強；RSI健康(46.8)；上漲放量；多方K線:大紅K\n04. 8996 高力 [TWSE] 分數 6 收 1340 漲跌幅 9.84% 量 8,498,324\n    站上MA20(1148.55)；MACD動能轉強；RSI健康(46.1)；上漲放量；多方K線:大紅K\n05. 6108 競國 [TWSE] 分數 6 收 38.85 漲跌幅 9.90% 量 8,128,327\n    站上MA20(35.47)；MACD動能轉強；RSI健康(46.8)；上漲放量；多方K線:大紅K\n06. 8021 尖點 [TWSE] 分數 6 收 324.5 漲跌幅 10.00% 量 6,401,519\n    站上MA20(308.23)；MACD動能轉強；RSI健康(40.2)；上漲放量；多方K線:大紅K\n07. 1569 濱川 [TPEx] 分數 6 收 89.9 漲跌幅 9.90% 量 6,168,448\n    站上MA20(82.84)；MACD動能轉強；RSI健康(44.2)；上漲放量；多方K線:大紅K\n08. 3081 聯亞 [TPEx] 分數 6 收 1830 漲跌幅 9.91% 量 4,477,614\n    站上MA20(1718.25)；MACD動能轉強；RSI健康(42.0)；上漲放量；多方K線:大紅K\n09. 2328 廣宇 [TWSE] 分數 6 收 43.65 漲跌幅 9.95% 量 4,304,599\n    站上MA20(40.98)；MACD動能轉強；RSI健康(44.7)；上漲放量；多方K線:大紅K\n10. 4931 新盛力 [TPEx] 分數 6 收 163.5 漲跌幅 9.73% 量 3,396,830\n    站上MA20(154.82)；MACD動能轉強；RSI健康(44.4)；上漲放量；多方K線:大紅K\n11. 6412 群電 [TWSE] 分數 6 收 55.6 漲跌幅 9.88% 量 2,588,278\n    站上MA20(52.30)；MACD動能轉強；RSI健康(53.8)；上漲放量；多方K線:大紅K\n12. 3022 威強電 [TWSE] 分數 6 收 74.9 漲跌幅 9.99% 量 2,262,292\n    站上MA20(69.97)；MACD動能轉強；RSI健康(52.5)；上漲放量；多方K線:大紅K\n13. 8289 泰藝 [TPEx] 分數 6 收 46.2 漲跌幅 10.00% 量 2,082,616\n    站上MA20(37.80)；MACD動能轉強；RSI健康(57.4)；上漲放量；多方K線:大紅K\n14. 6245 立端 [TPEx] 分數 6 收 88.6 漲跌幅 9.93% 量 1,553,056\n    站上MA20(81.06)；MACD動能轉強；RSI健康(46.2)；上漲放量；多方K線:大紅K\n15. 3455 由田 [TPEx] 分數 6 收 160.5 漲跌幅 9.93% 量 1,468,770\n    站上MA20(153.57)；MACD動能轉強；RSI健康(41.2)；上漲放量；多方K線:大紅K\n16. 6156 松上 [TPEx] 分數 6 收 23.15 漲跌幅 9.98% 量 1,257,961\n    站上MA20(20.21)；MACD動能轉強；RSI健康(55.2)；上漲放量；多方K線:大紅K\n17. 6811 宏碁資訊 [TPEx] 分數 6 收 258.5 漲跌幅 10.00% 量 558,919\n    站上MA20(228.62)；MACD動能轉強；RSI健康(53.6)；上漲放量；多方K線:大紅K\n18. 6225 天瀚 [TWSE] 分數 6 收 98.6 漲跌幅 9.92% 量 374,335\n    站上MA20(81.88)；MACD動能轉強；RSI健康(69.8)；上漲放量；多方K線:大紅K\n19. 6114 久威 [TPEx] 分數 6 收 21.7 漲跌幅 9.60% 量 361,760\n    站上MA20(19.38)；MACD動能轉強；RSI健康(53.0)；上漲放量；多方K線:大紅K\n20. 2236 百達-KY [TWSE] 分數 6 收 91.6 漲跌幅 9.96% 量 297,428\n    站上MA20(86.22)；MACD動能轉強；RSI健康(48.9)；上漲放量；多方K線:大紅K\n21. 7714 創泓科技 [TPEx] 分數 6 收 157.5 漲跌幅 9.76% 量 261,330\n    站上MA20(138.28)；MACD動能轉強；RSI健康(51.6)；上漲放量；多方K線:大紅K\n22. 5450 南良 [TPEx] 分數 6 收 13 漲跌幅 9.70% 量 257,561\n    站上MA20(12.40)；MACD動能轉強；RSI健康(48.5)；上漲放量；多方K線:大紅K\n23. 3485 敘豐 [TPEx] 分數 6 收 182.5 漲跌幅 9.94% 量 247,546\n    站上MA20(164.90)；MACD動能轉強；RSI健康(45.6)；上漲放量；多方K線:大紅K\n24. 3419 譁裕 [TWSE] 分數 6 收 9.71 漲跌幅 9.97% 量 242,976\n    站上MA20(9.30)；MACD動能轉強；RSI健康(48.1)；上漲放量；多方K線:大紅K\n25. 7730 暉盛-創 [TWSE] 分數 6 收 168 漲跌幅 9.80% 量 228,299\n    站上MA20(155.07)；MACD動能轉強；RSI健康(44.3)；上漲放量；多方K線:大紅K\n26. 6752 叡揚 [TPEx] 分數 6 收 96.9 漲跌幅 9.99% 量 209,389\n    站上MA20(86.79)；MACD動能轉強；RSI健康(54.0)；上漲放量；多方K線:大紅K\n27. 8024 佑華 [TPEx] 分數 6 收 11.3 漲跌幅 9.71% 量 201,068\n    站上MA20(9.60)；MACD動能轉強；RSI健康(55.3)；上漲放量；多方K線:大紅K\n28. 7547 碩網 [TPEx] 分數 6 收 51.5 漲跌幅 9.81% 量 178,996\n    站上MA20(49.00)；MACD動能轉強；RSI健康(47.7)；上漲放量；多方K線:大紅K\n29. 5398 慕康生醫 [TPEx] 分數 6 收 16.65 漲跌幅 9.90% 量 112,561\n    站上MA20(15.88)；MACD動能轉強；RSI健康(50.0)；上漲放量；多方K線:大紅K\n30. 8924 大田 [TPEx] 分數 6 收 38.9 漲跌幅 9.89% 量 87,036\n    站上MA20(37.48)；MACD動能轉強；RSI健康(46.1)；上漲放量；多方K線:大紅K\n31. 6906 現觀科 [TWSE] 分數 6 收 69 漲跌幅 9.87% 量 79,403\n    站上MA20(65.06)；MACD動能轉強；RSI健康(49.3)；上漲放量；多方K線:大紅K\n32. 7805 威聯通 [TPEx] 分數 6 收 374 漲跌幅 10.00% 量 66,828\n    站上MA20(359.73)；MACD動能轉強；RSI健康(45.3)；上漲放量；多方K線:大紅K\n33. 0050 元大台灣50 [TWSE] 分數 5 收 99.2 漲跌幅 1.95% 量 94,145,212\n    站上MA20(95.25)；MACD動能轉強；RSI健康(46.4)；多方K線:大紅K\n34. 1303 南亞 [TWSE] 分數 5 收 274.5 漲跌幅 8.07% 量 91,532,786\n    站上MA20(258.32)；MACD動能轉強；RSI健康(43.9)；多方K線:大紅K\n35. 3481 群創 [TWSE] 分數 5 收 37 漲跌幅 3.93% 量 79,943,908\n    站上MA20(35.44)；MACD動能轉強；RSI健康(44.4)；多方K線:大紅K\n36. 2303 聯電 [TWSE] 分數 5 收 94.7 漲跌幅 1.94% 量 66,930,530\n    站上MA20(93.40)；MACD動能轉強；RSI健康(44.6)；多方K線:大紅K\n37. 6770 力積電 [TWSE] 分數 5 收 54.8 漲跌幅 3.79% 量 51,388,530\n    站上MA20(53.00)；MACD動能轉強；RSI健康(47.3)；多方K線:大紅K\n38. 2327 國巨* [TWSE] 分數 5 收 399.5 漲跌幅 6.82% 量 41,663,485\n    站上MA20(366.32)；MACD動能轉強；RSI健康(48.1)；多方K線:大紅K\n39. 2301 光寶科 [TWSE] 分數 5 收 230 漲跌幅 9.79% 量 28,348,950\n    站上MA20(209.10)；MACD動能轉強；RSI健康(49.5)；多方K線:大紅K\n40. 2449 京元電子 [TWSE] 分數 5 收 209 漲跌幅 7.46% 量 27,320,233\n    站上MA20(193.47)；MACD動能轉強；RSI健康(48.6)；多方K線:大紅K\n41. 2317 鴻海 [TWSE] 分數 5 收 228 漲跌幅 1.79% 量 25,685,567\n    站上MA20(224.88)；MACD動能轉強；RSI健康(44.0)；多方K線:大紅K\n42. 6213 聯茂 [TWSE] 分數 5 收 567 漲跌幅 9.88% 量 24,243,931\n    站上MA20(467.80)；MACD動能轉強；RSI健康(53.3)；多方K線:大紅K\n43. 2308 台達電 [TWSE] 分數 5 收 1235 漲跌幅 9.78% 量 21,093,781\n    站上MA20(1123.25)；MACD動能轉強；RSI健康(49.7)；多方K線:大紅K\n44. 6274 台燿 [TPEx] 分數 5 收 862 漲跌幅 9.95% 量 20,747,276\n    站上MA20(829.40)；MACD動能轉強；RSI健康(42.7)；多方K線:大紅K\n45. 3231 緯創 [TWSE] 分數 5 收 167 漲跌幅 1.21% 量 20,368,502\n    站上MA20(162.72)；MACD動能轉強；RSI健康(47.8)；多方K線:錘子線\n46. 6190 萬泰科 [TPEx] 分數 5 收 79.2 漲跌幅 10.00% 量 20,360,573\n    站上MA20(62.68)；MACD動能轉強；RSI健康(59.8)；多方K線:大紅K\n47. 6182 合晶 [TPEx] 分數 5 收 74.1 漲跌幅 4.81% 量 18,919,738\n    站上MA20(70.36)；MACD動能轉強；RSI健康(42.0)；多方K線:大紅K\n48. 8358 金居 [TPEx] 分數 5 收 344 漲跌幅 9.90% 量 18,452,174\n    站上MA20(308.18)；MACD動能轉強；RSI健康(44.6)；多方K線:大紅K\n49. 2603 長榮 [TWSE] 分數 5 收 269.5 漲跌幅 5.27% 量 17,803,438\n    站上MA20(252.30)；MACD動能轉強；RSI健康(57.2)；多方K線:大紅K\n50. 6285 啟碁 [TWSE] 分數 5 收 220.5 漲跌幅 5.76% 量 15,466,858\n    站上MA20(191.97)；MACD動能轉強；RSI健康(58.0)；多方K線:大紅K",
-  "generated_at": "2026-12-03T17:13:28+08:00"
+  "report": "台股隔日觀察名單 2026-12-17\n資料來源：TWSE / TPEx 公開資料；僅供研究，不是投資建議。\n\n01. 2609 陽明 [TWSE] 分數 6 收 58.7 漲跌幅 5.39% 量 17,178,693\n    站上MA20(56.50)；MACD動能轉強；RSI健康(61.1)；上漲放量；多方K線:大紅K\n02. 2027 大成鋼 [TWSE] 分數 6 收 47.3 漲跌幅 7.01% 量 16,525,555\n    站上MA20(45.29)；MACD動能轉強；RSI健康(64.0)；上漲放量；多方K線:大紅K、晨星\n03. 5340 建榮 [TPEx] 分數 6 收 70.6 漲跌幅 9.97% 量 4,381,908\n    站上MA20(70.28)；MACD動能轉強；RSI健康(53.7)；上漲放量；多方K線:大紅K\n04. 4540 全球傳動 [TWSE] 分數 6 收 57.4 漲跌幅 9.96% 量 3,924,892\n    站上MA20(49.67)；MACD動能轉強；RSI健康(69.0)；上漲放量；多方K線:大紅K\n05. 1519 華城 [TWSE] 分數 6 收 584 漲跌幅 9.98% 量 2,857,674\n    站上MA20(500.27)；MACD動能轉強；RSI健康(65.3)；上漲放量；多方K線:大紅K\n06. 2365 昆盈 [TWSE] 分數 6 收 23.1 漲跌幅 10.00% 量 2,571,604\n    站上MA20(20.96)；MACD動能轉強；RSI健康(62.5)；上漲放量；多方K線:大紅K\n07. 6215 和椿 [TWSE] 分數 6 收 82.2 漲跌幅 9.89% 量 2,441,668\n    站上MA20(69.81)；MACD動能轉強；RSI健康(67.1)；上漲放量；多方K線:大紅K\n08. 1536 和大 [TWSE] 分數 6 收 37.75 漲跌幅 9.90% 量 1,674,605\n    站上MA20(33.55)；MACD動能轉強；RSI健康(64.9)；上漲放量；多方K線:大紅K\n09. 4909 新復興 [TPEx] 分數 6 收 33.9 漲跌幅 9.89% 量 1,072,831\n    站上MA20(31.11)；MACD動能轉強；RSI健康(59.8)；上漲放量；多方K線:大紅K\n10. 6741 91APP*-KY [TPEx] 分數 6 收 43.05 漲跌幅 9.96% 量 1,072,565\n    站上MA20(39.65)；MACD動能轉強；RSI健康(61.0)；上漲放量；多方K線:大紅K、晨星\n11. 8043 蜜望實 [TPEx] 分數 6 收 74.2 漲跌幅 9.93% 量 896,361\n    站上MA20(73.62)；MACD動能轉強；RSI健康(53.1)；上漲放量；多方K線:大紅K\n12. 3563 牧德 [TWSE] 分數 6 收 577 漲跌幅 9.90% 量 871,525\n    站上MA20(527.60)；MACD動能轉強；RSI健康(58.4)；上漲放量；多方K線:大紅K\n13. 3322 建舜電 [TPEx] 分數 6 收 7.3 漲跌幅 9.94% 量 339,332\n    站上MA20(6.98)；MACD動能轉強；RSI健康(56.9)；上漲放量；多方K線:大紅K\n14. 2408 南亞科 [TWSE] 分數 5 收 317.5 漲跌幅 5.83% 量 53,617,991\n    站上MA20(316.35)；MACD動能轉強；RSI健康(52.0)；多方K線:錘子線\n15. 2618 長榮航 [TWSE] 分數 5 收 45.6 漲跌幅 2.82% 量 43,990,184\n    站上MA20(45.40)；MACD動能轉強；RSI健康(50.4)；多方K線:大紅K\n16. 2374 佳能 [TWSE] 分數 5 收 58.6 漲跌幅 8.92% 量 22,945,609\n    站上MA20(48.05)；MACD動能轉強；RSI健康(68.7)；多方K線:大紅K\n17. 3105 穩懋 [TPEx] 分數 5 收 585 漲跌幅 9.96% 量 22,367,786\n    站上MA20(509.02)；MACD動能轉強；RSI健康(64.8)；多方K線:大紅K\n18. 2492 華新科 [TWSE] 分數 5 收 240.5 漲跌幅 9.82% 量 20,392,373\n    站上MA20(224.18)；MACD動能轉強；RSI健康(58.6)；多方K線:大紅K\n19. 3711 日月光投控 [TWSE] 分數 5 收 534 漲跌幅 8.54% 量 18,452,168\n    站上MA20(524.62)；MACD動能轉強；RSI健康(53.4)；多方K線:大紅K\n20. 2464 盟立 [TWSE] 分數 5 收 180.5 漲跌幅 9.73% 量 14,804,881\n    站上MA20(157.45)；MACD動能轉強；RSI健康(67.7)；多方K線:大紅K\n21. 2301 光寶科 [TWSE] 分數 5 收 213.5 漲跌幅 9.77% 量 11,582,846\n    站上MA20(202.53)；MACD動能轉強；RSI健康(56.9)；多方K線:大紅K\n22. 6949 沛爾*-創 [TWSE] 分數 5 收 46.2 漲跌幅 10.00% 量 10,068,884\n    站上MA20(38.80)；MACD動能轉強；上漲放量；多方K線:大紅K\n23. 6697 東捷資訊 [TPEx] 分數 5 收 70.1 漲跌幅 9.87% 量 9,706,678\n    站上MA20(58.23)；MACD動能轉強；RSI健康(69.1)；多方K線:大紅K\n24. 6919 康霈* [TWSE] 分數 5 收 82 漲跌幅 9.92% 量 8,312,292\n    站上MA20(70.72)；MACD動能轉強；RSI健康(68.7)；多方K線:大紅K\n25. 6213 聯茂 [TWSE] 分數 5 收 517 漲跌幅 9.88% 量 8,240,211\n    站上MA20(469.75)；MACD動能轉強；RSI健康(61.6)；多方K線:錘子線\n26. 4526 東台 [TWSE] 分數 5 收 36.5 漲跌幅 9.94% 量 7,287,806\n    站上MA20(36.41)；MACD動能轉強；RSI健康(57.4)；多方K線:大紅K\n27. 2049 上銀 [TWSE] 分數 5 收 320.5 漲跌幅 9.95% 量 6,322,254\n    站上MA20(290.55)；MACD動能轉強；RSI健康(63.2)；多方K線:大紅K\n28. 3324 雙鴻 [TPEx] 分數 5 收 863 漲跌幅 9.94% 量 4,597,001\n    站上MA20(851.00)；MACD動能轉強；RSI健康(54.8)；多方K線:大紅K\n29. 3594 磐儀 [TPEx] 分數 5 收 49.3 漲跌幅 9.92% 量 4,349,835\n    站上MA20(40.27)；MACD動能轉強；上漲放量；多方K線:大紅K\n30. 3022 威強電 [TWSE] 分數 5 收 87.3 漲跌幅 9.95% 量 4,226,512\n    站上MA20(73.45)；MACD動能轉強；上漲放量；多方K線:大紅K\n31. 2305 全友 [TWSE] 分數 5 收 32.9 漲跌幅 9.85% 量 3,172,007\n    站上MA20(31.58)；MACD動能轉強；RSI健康(56.1)；多方K線:大紅K\n32. 3081 聯亞 [TPEx] 分數 5 收 1560 漲跌幅 9.86% 量 3,019,458\n    站上MA20(1542.50)；MACD動能轉強；RSI健康(55.5)；多方K線:大紅K\n33. 5258 虹堡 [TWSE] 分數 5 收 51.8 漲跌幅 9.98% 量 2,801,316\n    站上MA20(41.99)；MACD動能轉強；上漲放量；多方K線:大紅K\n34. 2451 創見 [TWSE] 分數 5 收 264.5 漲跌幅 9.98% 量 2,623,043\n    站上MA20(234.65)；MACD動能轉強；RSI健康(60.5)；多方K線:大紅K\n35. 3532 台勝科 [TWSE] 分數 5 收 189 漲跌幅 9.88% 量 2,606,200\n    站上MA20(187.50)；MACD動能轉強；RSI健康(52.3)；多方K線:大紅K\n36. 6415 矽力*-KY [TWSE] 分數 5 收 339.5 漲跌幅 9.87% 量 2,186,359\n    站上MA20(318.27)；MACD動能轉強；RSI健康(53.5)；多方K線:大紅K\n37. 3653 健策 [TWSE] 分數 5 收 5505 漲跌幅 9.99% 量 2,028,910\n    站上MA20(4776.50)；MACD動能轉強；RSI健康(57.3)；多方K線:大紅K\n38. 3441 聯一光 [TPEx] 分數 5 收 159.5 漲跌幅 10.00% 量 1,929,525\n    站上MA20(149.53)；MACD動能轉強；RSI健康(53.1)；多方K線:大紅K\n39. 6188 廣明 [TPEx] 分數 5 收 50.9 漲跌幅 9.82% 量 1,697,879\n    站上MA20(46.50)；MACD動能轉強；RSI健康(62.6)；多方K線:大紅K\n40. 1597 直得 [TWSE] 分數 5 收 116 漲跌幅 9.95% 量 1,552,569\n    站上MA20(105.50)；MACD動能轉強；RSI健康(63.8)；多方K線:大紅K\n41. 8088 品安 [TPEx] 分數 5 收 38.6 漲跌幅 9.97% 量 1,246,955\n    站上MA20(31.81)；MACD動能轉強；RSI健康(67.6)；多方K線:大紅K\n42. 7610 聯友金屬-創 [TWSE] 分數 5 收 786 漲跌幅 9.93% 量 1,118,761\n    站上MA20(786.00)；MACD動能轉強；RSI健康(50.8)；多方K線:大紅K\n43. 7710 東擎科技 [TWSE] 分數 5 收 121 漲跌幅 10.00% 量 1,074,714\n    站上MA20(103.68)；MACD動能轉強；上漲放量；多方K線:大紅K\n44. 8374 羅昇 [TWSE] 分數 5 收 67.6 漲跌幅 9.92% 量 1,072,826\n    站上MA20(58.48)；MACD動能轉強；RSI健康(67.4)；多方K線:大紅K\n45. 6451 訊芯-KY [TWSE] 分數 5 收 210.5 漲跌幅 9.92% 量 1,025,791\n    站上MA20(210.30)；MACD動能轉強；RSI健康(54.7)；多方K線:大紅K\n46. 4561 健椿 [TPEx] 分數 5 收 44.85 漲跌幅 9.93% 量 922,818\n    站上MA20(40.63)；MACD動能轉強；RSI健康(60.7)；多方K線:大紅K\n47. 6533 晶心科 [TWSE] 分數 5 收 234.5 漲跌幅 9.84% 量 824,002\n    站上MA20(217.30)；MACD動能轉強；RSI健康(59.8)；多方K線:大紅K\n48. 6933 AMAX-KY [TWSE] 分數 5 收 265 漲跌幅 9.96% 量 813,272\n    站上MA20(254.25)；MACD動能轉強；RSI健康(54.5)；多方K線:大紅K\n49. 3533 嘉澤 [TWSE] 分數 5 收 1725 漲跌幅 9.87% 量 806,114\n    站上MA20(1548.75)；MACD動能轉強；RSI健康(59.1)；多方K線:大紅K\n50. 2467 志聖 [TWSE] 分數 5 收 277 漲跌幅 9.92% 量 757,449\n    站上MA20(256.25)；MACD動能轉強；RSI健康(57.3)；多方K線:大紅K",
+  "generated_at": "2026-12-17T22:33:06+08:00"
 }
